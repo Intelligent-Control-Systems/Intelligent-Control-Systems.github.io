@@ -1,26 +1,214 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Intelligent Control Systems Lab</title>
+  <meta name="theme-color" content="#172d43">
+  <meta name="description" content="Intelligent Control Systems Lab at Hiroshima University. Research in control theory, optimization, learning, and networked systems.">
+  <meta property="og:title" content="Intelligent Control Systems Lab | Hiroshima University">
+  <meta property="og:description" content="Control theory, optimization, and learning for intelligent systems. Explore our research, people, and publications.">
+  <meta property="og:type" content="website">
+  <title>Intelligent Control Systems Lab | Hiroshima University</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23172d43'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial' font-weight='700' font-size='25' fill='white'%3EICS%3C/text%3E%3C/svg%3E">
   <style>
-    body {
-      max-width: 900px;
-      margin: 80px auto;
-      padding: 0 24px;
-      font-family: Arial, sans-serif;
-      line-height: 1.8;
-      color: #263347;
-    }
-    h1 { color: #173b65; }
+    :root{--ink:#172d43;--text:#33465a;--muted:#596a7b;--accent:#80334f;--accent-dark:#64233a;--line:#dce3eb;--soft:#f4f6f9;--purple:#8271ac;--green:#387772;--white:#fff;--width:1180px;--radius:6px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:108px}body{margin:0;background:var(--white);color:var(--text);font-family:Arial,"Helvetica Neue",sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input{font:inherit}button,a,input,summary{-webkit-tap-highlight-color:transparent}:focus-visible{outline:3px solid #ba6b8d;outline-offset:5px}h1,h2,h3,p{margin:0}h1,h2,h3{color:var(--ink);font-weight:600;line-height:1.22}h1{font-size:clamp(2.9rem,5.2vw,4.65rem);letter-spacing:-.05em}h2{font-size:clamp(2rem,3.5vw,2.8rem);letter-spacing:-.035em}h3{font-size:1.22rem;letter-spacing:-.015em}img,svg{max-width:100%}button{cursor:pointer}.container{width:min(var(--width),calc(100% - 64px));margin-inline:auto}.skip{position:fixed;top:-100px;left:16px;background:var(--ink);color:white;padding:10px 18px;z-index:100}.skip:focus{top:12px}.university-bar{background:var(--ink);color:#e7edf3;font-size:.875rem}.university-bar .container{display:flex;align-items:center;justify-content:space-between;min-height:36px;gap:20px}.university-bar a{color:inherit;text-decoration:none}.university-bar a:hover{text-decoration:underline}.university-bar .school{color:#c6d1dc}
+    .site-header{position:sticky;top:0;background:rgba(255,255,255,.98);border-bottom:1px solid var(--line);z-index:30}.header-inner{min-height:90px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;gap:13px;align-items:center;text-decoration:none;color:var(--ink);flex-shrink:0}.brand-mark{display:grid;place-items:center;background:var(--ink);color:white;width:51px;height:51px;font-size:1.12rem;font-weight:700;letter-spacing:-.04em;border-bottom:4px solid var(--accent)}.brand-text{font-size:.95rem;font-weight:600;line-height:1.3}.brand-text small{display:block;font-size:.77rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:400;margin-top:5px}.nav-links{display:flex;gap:24px;align-items:center}.nav-links a{color:var(--text);text-decoration:none;font-size:.91rem;padding:30px 0;position:relative}.nav-links a::after{content:"";position:absolute;bottom:21px;height:2px;left:0;right:0;background:var(--accent);transform:scaleX(0);transition:transform .18s}.nav-links a:hover,.nav-links a[aria-current="location"]{color:var(--accent)}.nav-links a:hover::after,.nav-links a[aria-current="location"]::after{transform:scaleX(1)}.menu-toggle{display:none;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:8px 13px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:700;color:var(--accent);display:block;margin-bottom:18px}.button{display:inline-flex;align-items:center;justify-content:center;padding:11px 21px;border:1px solid var(--ink);border-radius:3px;font-size:.9rem;font-weight:600;text-decoration:none;color:white;background:var(--ink);min-height:46px;transition:background .18s,transform .18s}.button:hover{background:#294863;transform:translateY(-1px)}.button.secondary{color:var(--ink);background:white;border-color:#bfcbd6}.button.secondary:hover{background:var(--soft)}
+    .hero{overflow:hidden;background:linear-gradient(115deg,#fff 40%,#f1f4f9 100%);border-bottom:1px solid var(--line)}.hero-grid{display:grid;grid-template-columns:1.04fr 1fr;gap:28px;align-items:center;padding-top:72px;padding-bottom:62px}.hero h1 span{display:block}.hero h1 .lab-word{color:var(--accent)}.hero-lead{font-size:1.13rem;max-width:510px;color:var(--muted);line-height:1.75;margin-top:24px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.hero-affiliation{font-size:.84rem;color:var(--muted);margin-top:38px;padding-left:14px;border-left:2px solid var(--line);line-height:1.7}.hero-visual{position:relative;min-width:0}.hero-visual svg{display:block;width:100%;height:auto;overflow:visible}.visual-caption{display:flex;justify-content:space-between;gap:16px;padding:0 32px;font-size:.78rem;color:var(--muted);align-items:center}.animation-toggle{background:none;border:0;color:var(--muted);padding:7px 0;text-decoration:underline;text-underline-offset:3px;font-size:.78rem}.flow-edge{stroke-dasharray:5 9;animation:flow 5s linear infinite}.orbital-ring{transform-origin:265px 235px;animation:rotate 110s linear infinite}.visual-paused .flow-edge,.visual-paused .orbital-ring{animation-play-state:paused}@keyframes flow{to{stroke-dashoffset:-70}}@keyframes rotate{to{transform:rotate(360deg)}}
+    .intro-strip{padding:33px 0;background:white}.intro-grid{display:grid;grid-template-columns:1fr 2.3fr;gap:60px;align-items:start}.intro-grid strong{color:var(--ink);font-size:.93rem}.intro-grid p{font-size:1rem;color:var(--muted);max-width:790px}.section{padding:84px 0}.section.soft{background:var(--soft)}.section-head{display:flex;justify-content:space-between;gap:36px;align-items:end;margin-bottom:38px}.section-head p{max-width:410px;color:var(--muted);font-size:.95rem}.section-head .eyebrow{margin-bottom:12px}.section-link{font-size:.9rem;font-weight:600;white-space:nowrap}.research-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}.research-item{padding:28px 0 31px;border-top:1px solid #cfd9e3;display:grid;grid-template-columns:92px 1fr;gap:23px}.research-item p{font-size:.94rem;margin-top:12px;color:var(--muted)}.research-art{width:92px;height:92px;border-radius:50%;background:white;display:grid;place-items:center}.research-art svg{width:73px;height:73px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}.tag{color:#536477;font-size:.75rem;border:1px solid #d7dfe9;border-radius:3px;padding:2px 8px;background:rgba(255,255,255,.5)}
+    .news-layout{display:grid;grid-template-columns:.78fr 1.7fr;gap:80px}.news-intro p{font-size:.95rem;color:var(--muted);margin-top:19px}.news-list{border-top:1px solid var(--line)}.news-item{display:grid;grid-template-columns:90px 1fr;gap:25px;padding:25px 0;border-bottom:1px solid var(--line)}.news-date{color:var(--muted);font-size:.83rem}.news-date span{display:block;color:var(--ink);font-weight:600;font-size:1rem}.news-item h3{font-size:1.04rem;line-height:1.5}.news-item h3 a{color:var(--ink);text-decoration:none}.news-item h3 a:hover{color:var(--accent);text-decoration:underline}.news-item p{font-size:.88rem;color:var(--muted);margin-top:6px}.news-type{font-size:.73rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px;display:block}
+    .people-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.person{background:white;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}.person-top{height:134px;display:grid;place-items:center;background:#e8edf4;position:relative;overflow:hidden}.person-top::before,.person-top::after{content:"";position:absolute;width:190px;height:190px;border:1px solid rgba(23,45,67,.1);border-radius:50%;top:20px;left:calc(50% - 95px)}.person-top::after{width:230px;height:230px;left:calc(50% - 115px);top:0}.person:nth-child(2) .person-top{background:#eee9f2}.person:nth-child(3) .person-top{background:#e7efec}.person:nth-child(4) .person-top{background:#edeaf3}.initials{display:grid;place-items:center;width:73px;height:73px;border:1px solid rgba(23,45,67,.18);border-radius:50%;font-family:Georgia,serif;font-size:1.65rem;color:var(--ink);position:relative;z-index:1;background:rgba(255,255,255,.62)}.person-content{padding:23px 21px;display:flex;flex:1;flex-direction:column}.person h3{font-size:1.13rem}.person .role{font-size:.8rem;color:var(--accent);margin:7px 0 14px;min-height:45px;line-height:1.5}.person .interests{font-size:.85rem;color:var(--muted);margin-bottom:20px}.person-links{display:flex;gap:16px;font-size:.8rem;margin-top:auto;padding-top:13px;border-top:1px solid var(--line)}.person-links a{font-weight:600;text-decoration:none}.person-links a:hover{text-decoration:underline}.people-foot{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-top:28px;padding:18px 23px;background:#e9edf3;border-radius:var(--radius);font-size:.9rem}.people-foot p{color:var(--text)}
+    .publication-tools{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:16px}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{padding:8px 14px;border:1px solid var(--line);background:white;color:var(--muted);font-size:.82rem;border-radius:4px;min-height:40px}.filter[aria-pressed="true"]{background:var(--ink);color:white;border-color:var(--ink)}.search-wrap{position:relative;min-width:235px}.search-wrap input{width:100%;padding:9px 13px 9px 37px;border:1px solid #c6d2de;border-radius:4px;background:white;color:var(--ink);font-size:.87rem;min-height:42px}.search-wrap svg{position:absolute;left:12px;top:13px;width:16px;height:16px;color:var(--muted)}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.pub-count{color:var(--muted);font-size:.78rem;margin-bottom:14px}.publications-list{border-top:1px solid var(--line)}.publication{display:grid;grid-template-columns:76px 1fr;gap:26px;padding:28px 0;border-bottom:1px solid var(--line)}[hidden]{display:none!important}.pub-year{font-family:Georgia,serif;font-size:1.5rem;color:var(--muted);padding-top:1px}.publication h3{font-size:1.06rem;line-height:1.5;max-width:920px}.publication h3 a{color:var(--ink);text-decoration:none}.publication h3 a:hover{color:var(--accent);text-decoration:underline}.pub-authors{font-size:.88rem;margin-top:7px;color:var(--muted)}.pub-venue{font-size:.87rem;margin-top:5px;color:var(--text)}.pub-type{font-size:.68rem;text-transform:uppercase;letter-spacing:.07em;background:var(--soft);padding:3px 7px;border-radius:3px;margin-right:8px;color:var(--accent);white-space:nowrap}.pub-links{display:flex;gap:17px;margin-top:12px;font-size:.78rem;align-items:flex-start}.pub-links>a{text-decoration:none;font-weight:600}.pub-links>a:hover{text-decoration:underline}.bibtex summary{cursor:pointer;list-style:none;font-weight:600;color:var(--accent)}.bibtex summary::-webkit-details-marker{display:none}.bibtex summary:hover{text-decoration:underline}.bibtex pre{white-space:pre-wrap;overflow-wrap:anywhere;max-width:760px;padding:17px;background:var(--soft);border:1px solid var(--line);font-size:.75rem;color:var(--text);line-height:1.6}.bibtex[open]{flex:1}.pub-empty{padding:28px;background:var(--soft);border-radius:4px;color:var(--muted)}.pub-footer{display:flex;gap:24px;flex-wrap:wrap;margin-top:25px;font-size:.88rem}
+    .contact-section{background:var(--ink);color:#d1dce6;padding:75px 0}.contact-section h2,.contact-section h3{color:white}.contact-section .eyebrow{color:#dbaec0}.contact-grid{display:grid;grid-template-columns:1.2fr 1fr .9fr;gap:60px}.contact-intro p{margin-top:22px;max-width:340px;color:#c4d0dc;font-size:.95rem}.contact-grid h3{font-size:1rem;margin-bottom:20px}.contact-grid address{font-size:.9rem;line-height:1.9;font-style:normal;color:#c4d0dc}.contact-grid a{color:#f0d7e2;text-decoration:none}.contact-grid a:hover{text-decoration:underline}.contact-small{font-size:.85rem;margin-bottom:14px;color:#c4d0dc}.contact-small strong{color:white;display:block;font-weight:400}.contact-links{display:flex;flex-direction:column;gap:10px;font-size:.86rem}.footer{background:#112337;color:#bac8d7;font-size:.77rem;padding:22px 0;border-top:1px solid #32465a}.footer .container{display:flex;justify-content:space-between;gap:25px;align-items:center}.footer a{color:#d7e1ec;text-decoration:none}.footer a:hover{text-decoration:underline}.footer-links{display:flex;gap:22px}
+    @media(min-width:1500px){.hero-grid{padding-top:90px;padding-bottom:80px}}@media(max-width:1100px){.nav-links{gap:17px}.brand-text{font-size:.85rem}.brand-mark{width:45px;height:45px}.hero-grid{gap:12px}.people-grid{gap:15px}.person-content{padding:20px 17px}.contact-grid{gap:35px}.news-layout{gap:45px}}
+    @media(max-width:900px){.container{width:calc(100% - 44px)}.header-inner{min-height:78px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:white;padding:10px 22px 20px;border-bottom:1px solid var(--line);box-shadow:0 12px 20px #172d430a;flex-direction:column;align-items:stretch;gap:0}.nav-links.is-open{display:flex}.nav-links a{padding:12px 8px}.nav-links a::after{display:none}.nav-links a[aria-current="location"]{background:var(--soft);border-radius:3px}.hero-grid{padding:55px 0 48px;grid-template-columns:1.1fr 1fr}.hero-lead{font-size:1rem}.hero-affiliation{font-size:.76rem;margin-top:26px}.visual-caption{padding-inline:7px;font-size:.7rem;gap:10px}.animation-toggle{font-size:.7rem}.intro-grid{gap:35px;grid-template-columns:1fr 2fr}.section{padding:65px 0}.research-grid{column-gap:30px}.research-item{grid-template-columns:65px 1fr;gap:17px}.research-art{width:65px;height:65px}.research-art svg{width:55px;height:55px}.research-item h3{font-size:1.1rem}.people-grid{grid-template-columns:repeat(2,1fr);gap:24px}.person .role{min-height:0}.person-top{height:120px}.contact-grid{grid-template-columns:1.2fr 1fr}.contact-intro{grid-column:1/-1}.contact-intro p{max-width:660px;margin-top:16px}.university-bar .school{font-size:.73rem}.section-head p{max-width:330px}}
+    @media(max-width:640px){html{scroll-padding-top:92px}.container{width:calc(100% - 36px)}.university-bar .school{display:none}.university-bar .container{min-height:32px;font-size:.76rem}.header-inner{min-height:74px}.brand-mark{width:43px;height:43px}.brand-text{font-size:.79rem}.brand-text small{font-size:.65rem;margin-top:3px}.menu-toggle{font-size:.8rem;padding:7px 11px}.nav-links{top:74px}.hero-grid{grid-template-columns:1fr;padding:43px 0 30px;gap:24px}.eyebrow{font-size:.69rem;margin-bottom:14px}h1{font-size:clamp(2.7rem,10.2vw,3.6rem)}.hero-lead{margin-top:20px;font-size:1rem;max-width:440px}.hero-actions{margin-top:24px}.hero-affiliation{margin-top:25px;font-size:.78rem}.hero-visual{max-width:430px;width:100%;margin:0 auto}.hero-visual svg{margin-top:-10px;margin-bottom:-12px}.visual-caption{padding-inline:20px;font-size:.72rem}.animation-toggle{font-size:.72rem}.intro-strip{padding:27px 0}.intro-grid{grid-template-columns:1fr;gap:9px}.intro-grid p{font-size:.91rem}.section{padding:54px 0}.section-head{display:block;margin-bottom:29px}.section-head p{margin-top:16px;max-width:100%;font-size:.91rem}.section-head .section-link{display:inline-block;margin-top:18px}.research-grid{grid-template-columns:1fr}.research-item{padding:23px 0;grid-template-columns:67px 1fr}.research-item p{font-size:.9rem}.news-layout{grid-template-columns:1fr;gap:28px}.news-intro p{margin-top:13px}.news-item{grid-template-columns:65px 1fr;gap:15px;padding:22px 0}.news-date{font-size:.73rem}.news-date span{font-size:.92rem}.news-item h3{font-size:.96rem}.news-item p{font-size:.83rem}.people-grid{gap:15px}.person-top{height:105px}.initials{width:62px;height:62px;font-size:1.4rem}.person-content{padding:18px 14px}.person h3{font-size:1rem}.person .role{font-size:.72rem;min-height:44px;margin-bottom:10px}.person .interests{font-size:.78rem}.person-links{gap:12px;font-size:.73rem;flex-wrap:wrap}.people-foot{display:block;padding:18px;font-size:.86rem}.people-foot a{display:inline-block;margin-top:10px}.publication-tools{flex-direction:column;align-items:stretch;gap:14px}.filter{font-size:.77rem;padding:7px 11px}.publication{grid-template-columns:48px 1fr;gap:12px;padding:24px 0}.pub-year{font-size:1.2rem}.publication h3{font-size:.97rem}.pub-authors,.pub-venue{font-size:.8rem}.pub-type{display:inline-block;margin-bottom:5px}.pub-links{gap:13px;font-size:.75rem;flex-wrap:wrap}.bibtex[open]{flex-basis:100%}.pub-footer{gap:12px;flex-direction:column;font-size:.82rem}.contact-section{padding:53px 0}.contact-grid{grid-template-columns:1fr;gap:32px}.contact-intro{grid-column:auto}.contact-intro p{font-size:.91rem}.contact-grid h3{margin-bottom:13px}.footer .container{display:block}.footer-links{margin-top:12px;gap:20px}.search-wrap{min-width:0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}@media print{.site-header,.university-bar,.hero-visual,.hero-actions,.publication-tools,.animation-toggle,.menu-toggle,.footer-links,.skip{display:none!important}.container{width:100%}.hero-grid,.intro-grid,.research-grid,.news-layout,.contact-grid{display:block}.section,.hero-grid,.contact-section{padding:24px 0}.people-grid{grid-template-columns:repeat(2,1fr)}.person,.publication,.research-item{break-inside:avoid}.contact-section,.footer{background:white;color:var(--ink)}.contact-section h2,.contact-section h3,.contact-grid address,.contact-intro p,.contact-grid a,.contact-small,.contact-small strong{color:var(--ink)}a{color:inherit}.publication[hidden]{display:grid!important}}
   </style>
 </head>
 <body>
-  <h1>Intelligent Control Systems Lab</h1>
-  <p>Hiroshima University</p>
-  <h2>Welcome</h2>
-  <p>Our laboratory website is under construction.</p>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="university-bar"><div class="container"><a href="https://www.hiroshima-u.ac.jp/en">Hiroshima University</a><a class="school" href="https://www.hiroshima-u.ac.jp/en/adse">Graduate School of Advanced Science and Engineering</a></div></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#home" aria-label="Intelligent Control Systems Lab home"><span class="brand-mark" aria-hidden="true">ICS</span><span class="brand-text">Intelligent Control<br>Systems Lab<small>Hiroshima University</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+    <nav class="nav-links" id="primary-navigation" aria-label="Main navigation"><a href="#home" aria-current="location">Home</a><a href="#research">Research</a><a href="#news">News</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+<main id="main">
+  <!-- EDIT: HOME — laboratory introduction and research message -->
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Control · Optimization · Learning</span>
+        <h1 id="hero-title"><span>Intelligent</span><span>Control Systems</span><span class="lab-word">Lab.</span></h1>
+        <p class="hero-lead">Understanding dynamical systems.<br>Designing intelligent behavior.</p>
+        <p class="hero-lead" style="font-size:.98rem;margin-top:14px">We connect control theory, optimization, and learning to study how complex systems behave and how to control them.</p>
+        <div class="hero-actions"><a class="button" href="#research">Explore our research</a><a class="button secondary" href="#people">Meet the team</a></div>
+        <p class="hero-affiliation">Graduate School of Advanced Science and Engineering<br>Hiroshima University · Higashi-Hiroshima, Japan</p>
+      </div>
+      <figure class="hero-visual" style="margin:0" aria-labelledby="network-caption">
+        <svg viewBox="0 0 530 445" role="img" aria-labelledby="network-title network-description">
+          <title id="network-title">Connected systems and collective behavior</title>
+          <desc id="network-description">An illustrative network of interacting agents. Connecting lines represent communication between systems. This is a conceptual illustration, not experimental data.</desc>
+          <defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#cbd5e2"/></pattern><radialGradient id="network-glow"><stop stop-color="#e1e8f5" stop-opacity=".7"/><stop offset="1" stop-color="#f5f7fb" stop-opacity="0"/></radialGradient></defs>
+          <rect x="20" y="20" width="490" height="390" fill="url(#grid)" opacity=".6"/>
+          <circle cx="265" cy="220" r="205" fill="url(#network-glow)"/>
+          <g fill="none" stroke="#d9dfea" stroke-width="1"><ellipse cx="265" cy="223" rx="199" ry="133" transform="rotate(-28 265 223)"/><ellipse cx="265" cy="223" rx="196" ry="139" transform="rotate(33 265 223)"/><circle cx="265" cy="223" r="163" stroke-dasharray="3 7"/><path d="M45 353H488M83 50V390"/></g>
+          <g class="orbital-ring" fill="none" stroke="#b8c5d9" opacity=".7"><ellipse cx="265" cy="235" rx="204" ry="63" transform="rotate(-46 265 235)"/></g>
+          <g stroke="#9faec5" stroke-width="1.5" fill="none"><path d="M130 161L244 102L385 151L417 285L294 342L155 306L130 161L272 226L385 151M244 102L272 226L294 342M155 306L272 226L417 285M130 161L385 151M244 102L155 306"/></g>
+          <g stroke="#80334f" stroke-width="2" fill="none" class="flow-edge"><path d="M130 161L272 226L385 151M244 102L272 226L294 342M155 306L272 226L417 285"/></g>
+          <g fill="#fff" stroke="#172d43" stroke-width="2"><circle cx="130" cy="161" r="18"/><circle cx="244" cy="102" r="18"/><circle cx="385" cy="151" r="18"/><circle cx="417" cy="285" r="18"/><circle cx="294" cy="342" r="18"/><circle cx="155" cy="306" r="18"/></g>
+          <g fill="#172d43"><circle cx="130" cy="161" r="5"/><circle cx="244" cy="102" r="5"/><circle cx="385" cy="151" r="5"/><circle cx="417" cy="285" r="5"/><circle cx="294" cy="342" r="5"/><circle cx="155" cy="306" r="5"/></g>
+          <circle cx="272" cy="226" r="34" fill="#80334f" opacity=".08"/><circle cx="272" cy="226" r="23" fill="#80334f"/><circle cx="272" cy="226" r="7" fill="white"/>
+          <g font-family="Arial,sans-serif" font-size="12" fill="#596a7b"><text x="96" y="125">AGENT</text><text x="357" y="115">SYSTEM</text><text x="364" y="335">INTERACTION</text><text x="102" y="387" font-size="11" letter-spacing="2">LOCAL RULES. COLLECTIVE BEHAVIOR.</text></g>
+        </svg>
+        <figcaption class="visual-caption" id="network-caption"><span>Networked intelligence · conceptual illustration</span><button type="button" class="animation-toggle" aria-pressed="false">Pause animation</button></figcaption>
+      </figure>
+    </div>
+  </section>
+  <div class="intro-strip"><div class="container intro-grid"><strong>Theory with a systems perspective.</strong><p>Our research spans nonlinear and optimal control, sparse and distributed optimization, and learning for dynamical systems. We develop mathematical methods with applications in networked systems and robotics.</p></div></div>
+
+  <!-- EDIT: RESEARCH — update descriptions and keywords here -->
+  <section id="research" class="section soft" aria-labelledby="research-title"><div class="container">
+    <div class="section-head"><div><span class="eyebrow">Research</span><h2 id="research-title">From mathematical foundations<br>to intelligent systems.</h2></div><p>We study the interplay between dynamics, computation, and information across four connected research themes.</p></div>
+    <div class="research-grid">
+      <article class="research-item"><div class="research-art" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><ellipse cx="40" cy="40" rx="31" ry="23" stroke="#b2bfd0"/><ellipse cx="40" cy="40" rx="21" ry="15" stroke="#8094ac"/><path d="M9 18C66 3 72 66 38 62C12 59 24 23 45 30C61 38 38 52 39 40" stroke="#80334f" stroke-width="2.5"/><circle cx="40" cy="40" r="3" fill="#172d43"/></svg></div><div><h3>Nonlinear &amp; homogeneous control</h3><p>Stability and feedback design for nonlinear systems, with an emphasis on homogeneity, finite-time convergence, and control under quantized information.</p><div class="tags"><span class="tag">Lyapunov methods</span><span class="tag">Finite-time stability</span><span class="tag">Quantization</span></div></div></article>
+      <article class="research-item"><div class="research-art" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><path d="M10 66H71M14 66V12" stroke="#b2bfd0"/><path d="M20 66V45M29 66V25M38 66V53M47 66V18M56 66V45M65 66V33" stroke="#c9d1dd" stroke-width="5"/><path d="M29 66V25M47 66V18M65 66V33" stroke="#80334f" stroke-width="5"/><path d="M20 15H37" stroke="#172d43" stroke-width="2"/></svg></div><div><h3>Sparse &amp; optimal control</h3><p>Optimization-based methods for control and estimation. We explore sparsity, maximum hands-off control, and algorithms that use actuation and communication efficiently.</p><div class="tags"><span class="tag">Sparse modeling</span><span class="tag">Convex optimization</span><span class="tag">Optimal control</span></div></div></article>
+      <article class="research-item"><div class="research-art" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><path d="M17 22L49 13L67 42L49 66L16 57L17 22L42 40L49 13M16 57L42 40L67 42M42 40L49 66" stroke="#9cacc1" stroke-width="1.7"/><g fill="white" stroke="#172d43" stroke-width="2"><circle cx="17" cy="22" r="5"/><circle cx="49" cy="13" r="5"/><circle cx="67" cy="42" r="5"/><circle cx="49" cy="66" r="5"/><circle cx="16" cy="57" r="5"/></g><circle cx="42" cy="40" r="7" fill="#80334f"/></svg></div><div><h3>Multi-agent &amp; networked systems</h3><p>Coordination and optimization through local interactions. Topics include consensus, distributed algorithms, and the role of communication in collective behavior.</p><div class="tags"><span class="tag">Consensus</span><span class="tag">Distributed optimization</span><span class="tag">Network systems</span></div></div></article>
+      <article class="research-item"><div class="research-art" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><rect x="9" y="26" width="24" height="24" rx="3" stroke="#172d43" stroke-width="2"/><rect x="47" y="26" width="24" height="24" rx="3" stroke="#80334f" stroke-width="2"/><path d="M33 38H47M59 50V64H21V50M21 26V14H59V26" stroke="#9cacc1" stroke-width="1.7"/><path d="M16 42L20 34L25 42L29 33M52 41L57 34L63 39L67 33" stroke="#80334f" stroke-width="1.7"/></svg></div><div><h3>Learning &amp; data-driven control</h3><p>Combining system structure with measured data to analyze dynamics and design controllers. We study data-driven methods for reliable decision-making in dynamical systems.</p><div class="tags"><span class="tag">Machine learning</span><span class="tag">System identification</span><span class="tag">Cyber-physical systems</span></div></div></article>
+    </div>
+  </div></section>
+
+  <!-- EDIT: NEWS — newest item first; dates are dates of public announcements -->
+  <section id="news" class="section" aria-labelledby="news-title"><div class="container news-layout">
+    <div class="news-intro"><span class="eyebrow">News &amp; activities</span><h2 id="news-title">From the lab.</h2><p>Selected publications, research updates, and academic activities from our members.</p></div>
+    <div class="news-list">
+      <article class="news-item"><time class="news-date" datetime="2026-04"><span>2026</span>April</time><div><span class="news-type">Conference paper</span><h3><a href="https://arxiv.org/abs/2604.15624">Lyapunov analysis of augmented primal-dual gradient flow</a></h3><p>A paper by Mengmou Li, Lijun Zhu, and Masaaki Nagahara was accepted for IFAC 2026.</p></div></article>
+      <article class="news-item"><time class="news-date" datetime="2026-02"><span>2026</span>February</time><div><span class="news-type">Research support</span><h3><a href="https://mengmouli.github.io/">JSPS support for early-career research</a></h3><p>Mengmou Li announced the approval of his Grant-in-Aid for Early-Career Scientists application.</p></div></article>
+      <article class="news-item"><time class="news-date" datetime="2025"><span>2025</span></time><div><span class="news-type">Open-access book</span><h3><a href="https://nagahara-masaaki.github.io/spm_en.html">Compressed Sensing Approach to Systems and Control</a></h3><p>Masaaki Nagahara's book is available with accompanying Python code and teaching materials.</p></div></article>
+    </div>
+  </div></section>
+
+  <!-- EDIT: PEOPLE — replace initials with your own approved photographs if desired -->
+  <section id="people" class="section soft" aria-labelledby="people-title"><div class="container">
+    <div class="section-head"><div><span class="eyebrow">People</span><h2 id="people-title">Meet our faculty.</h2></div><p>Researchers working across control theory, optimization, learning, and their applications.</p></div>
+    <div class="people-grid">
+      <article class="person"><div class="person-top" aria-hidden="true"><span class="initials">MN</span></div><div class="person-content"><h3>Masaaki Nagahara</h3><p class="role">Professor</p><p class="interests">Control theory, machine learning, and sparse modeling.</p><div class="person-links"><a href="https://nagahara-masaaki.github.io/" aria-label="Masaaki Nagahara personal website">Website</a><a href="mailto:nagam@hiroshima-u.ac.jp" aria-label="Email Masaaki Nagahara">Email</a></div></div></article>
+      <article class="person"><div class="person-top" aria-hidden="true"><span class="initials">ML</span></div><div class="person-content"><h3>Mengmou Li</h3><p class="role">Associate Professor</p><p class="interests">Optimization, systems and control, and cyber-physical systems.</p><div class="person-links"><a href="https://mengmouli.github.io/" aria-label="Mengmou Li personal website">Website</a><a href="mailto:mengmou@hiroshima-u.ac.jp" aria-label="Email Mengmou Li">Email</a></div></div></article>
+      <article class="person"><div class="person-top" aria-hidden="true"><span class="initials">YZ</span></div><div class="person-content"><h3>Yu Zhou</h3><p class="role">Assistant Professor<br>(Special Appointment)</p><p class="interests">Nonlinear and homogeneous control, quantization, and robotics.</p><div class="person-links"><a href="https://seeds.office.hiroshima-u.ac.jp/profile/en.50976087085bb11e520e17560c007669.html" aria-label="Yu Zhou university profile">Profile</a><a href="mailto:yuzhou@hiroshima-u.ac.jp" aria-label="Email Yu Zhou">Email</a></div></div></article>
+      <article class="person"><div class="person-top" aria-hidden="true"><span class="initials">TI</span></div><div class="person-content"><h3>Takumi Iwata</h3><p class="role">Assistant Professor<br>(Special Appointment)</p><p class="interests">Data-driven control, network systems, and sparse control.</p><div class="person-links"><a href="https://sites.google.com/view/tiwata" aria-label="Takumi Iwata personal website">Website</a><a href="mailto:tiwata@hiroshima-u.ac.jp" aria-label="Email Takumi Iwata">Email</a></div></div></article>
+    </div>
+    <!-- Add student and alumni lists here when the names and permissions are confirmed. -->
+    <div class="people-foot"><p>Interested in studying or collaborating with us?</p><a href="#contact">Get in touch</a></div>
+  </div></section>
+
+  <!-- EDIT: PUBLICATIONS — static entries remain readable without JavaScript -->
+  <section id="publications" class="section" aria-labelledby="publications-title"><div class="container">
+    <div class="section-head"><div><span class="eyebrow">Publications</span><h2 id="publications-title">Selected work.</h2></div><p>A selection of papers and books by our faculty. Complete publication lists are available on individual members' websites.</p></div>
+    <div class="publication-tools" hidden id="publication-tools"><div class="filters" role="group" aria-label="Filter publications by type"><button class="filter" type="button" data-type="all" aria-pressed="true">All work</button><button class="filter" type="button" data-type="journal" aria-pressed="false">Journal articles</button><button class="filter" type="button" data-type="conference" aria-pressed="false">Conference papers</button><button class="filter" type="button" data-type="book" aria-pressed="false">Books</button></div><div class="search-wrap"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="M12 12L17 17" stroke="currentColor" stroke-width="1.5"/></svg><label for="publication-search" class="sr-only">Search selected publications</label><input id="publication-search" type="search" placeholder="Search publications" autocomplete="off"></div></div>
+    <p class="pub-count" id="publication-count" role="status" aria-live="polite">5 selected publications</p>
+    <div class="publications-list">
+      <article class="publication" data-type="conference"><div class="pub-year">2026</div><div><h3><a href="https://arxiv.org/abs/2604.15624">A Common Lyapunov Matrix Approach to the Exponential Stability of Augmented Primal-Dual Gradient Flow as LPV Systems</a></h3><p class="pub-authors">Mengmou Li, Lijun Zhu, and Masaaki Nagahara</p><p class="pub-venue"><span class="pub-type">Conference</span>IFAC 2026 · accepted; preprint available</p><div class="pub-links"><a href="https://arxiv.org/abs/2604.15624">Preprint</a><a href="https://arxiv.org/pdf/2604.15624">PDF</a><details class="bibtex"><summary>BibTeX</summary><pre>@misc{li2026common,
+  title={A Common Lyapunov Matrix Approach to the Exponential Stability of Augmented Primal-Dual Gradient Flow as LPV Systems},
+  author={Li, Mengmou and Zhu, Lijun and Nagahara, Masaaki},
+  year={2026},
+  eprint={2604.15624},
+  archivePrefix={arXiv},
+  primaryClass={eess.SY},
+  note={Accepted for IFAC 2026}
+}</pre></details></div></div></article>
+      <article class="publication" data-type="journal"><div class="pub-year">2025</div><div><h3><a href="https://www.sciencedirect.com/science/article/pii/S0005109824004679">Convergence Rate Bounds for the Mirror Descent Method: IQCs, Popov Criterion and Bregman Divergence</a></h3><p class="pub-authors">Mengmou Li, Khaled Laib, Takeshi Hatanaka, and Ioannis Lestas</p><p class="pub-venue"><span class="pub-type">Journal</span>Automatica, vol. 171, article 111973</p><div class="pub-links"><a href="https://www.sciencedirect.com/science/article/pii/S0005109824004679">Publisher</a><details class="bibtex"><summary>BibTeX</summary><pre>@article{li2025mirror,
+  title={Convergence Rate Bounds for the Mirror Descent Method: IQCs, Popov Criterion and Bregman Divergence},
+  author={Li, Mengmou and Laib, Khaled and Hatanaka, Takeshi and Lestas, Ioannis},
+  journal={Automatica},
+  volume={171},
+  pages={111973},
+  year={2025}
+}</pre></details></div></div></article>
+      <article class="publication" data-type="book"><div class="pub-year">2025</div><div><h3><a href="https://nagahara-masaaki.github.io/spm_en.html">Compressed Sensing Approach to Systems and Control</a></h3><p class="pub-authors">Masaaki Nagahara</p><p class="pub-venue"><span class="pub-type">Book</span>Now Publishers · open access</p><div class="pub-links"><a href="https://nagahara-masaaki.github.io/CS_now_book.pdf">PDF</a><a href="https://nagahara-masaaki.github.io/spm_en.html">Code &amp; lectures</a><details class="bibtex"><summary>BibTeX</summary><pre>@book{nagahara2025compressed,
+  title={Compressed Sensing Approach to Systems and Control},
+  author={Nagahara, Masaaki},
+  publisher={Now Publishers},
+  address={Boston--Delft},
+  year={2025},
+  doi={10.1561/9781638285052}
+}</pre></details></div></div></article>
+      <article class="publication" data-type="conference"><div class="pub-year">2025</div><div><h3><a href="https://ieeexplore.ieee.org/abstract/document/11108090">Exponential Convergence of Augmented Primal-dual Gradient Algorithms for Partially Strongly Convex Functions</a></h3><p class="pub-authors">Mengmou Li and Masaaki Nagahara</p><p class="pub-venue"><span class="pub-type">Conference</span>American Control Conference (ACC), pp. 2280–2285</p><div class="pub-links"><a href="https://ieeexplore.ieee.org/abstract/document/11108090">Publisher</a><details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{li2025augmented,
+  title={Exponential Convergence of Augmented Primal-dual Gradient Algorithms for Partially Strongly Convex Functions},
+  author={Li, Mengmou and Nagahara, Masaaki},
+  booktitle={2025 American Control Conference (ACC)},
+  pages={2280--2285},
+  year={2025}
+}</pre></details></div></div></article>
+      <article class="publication" data-type="journal"><div class="pub-year">2024</div><div><h3><a href="https://www.sciencedirect.com/science/article/pii/S0005109824000402">Generalized homogeneous rigid-body attitude control</a></h3><p class="pub-authors">Yu Zhou, Andrey Polyakov, and Gang Zheng</p><p class="pub-venue"><span class="pub-type">Journal</span>Automatica, vol. 163, article 111548</p><div class="pub-links"><a href="https://www.sciencedirect.com/science/article/pii/S0005109824000402">Publisher</a><details class="bibtex"><summary>BibTeX</summary><pre>@article{zhou2024homogeneous,
+  title={Generalized homogeneous rigid-body attitude control},
+  author={Zhou, Yu and Polyakov, Andrey and Zheng, Gang},
+  journal={Automatica},
+  volume={163},
+  pages={111548},
+  year={2024}
+}</pre></details></div></div></article>
+    </div>
+    <p class="pub-empty" id="publication-empty" hidden>No publications match your search. Try another title, author, or year.</p>
+    <div class="pub-footer"><a href="https://nagahara-masaaki.github.io/jst2_e.html">Masaaki Nagahara · complete publication list</a><a href="https://mengmouli.github.io/Publications.html">Mengmou Li · complete publication list</a></div>
+  </div></section>
+
+  <!-- EDIT: CONTACT — public contact details; individual offices may differ -->
+  <section id="contact" class="contact-section" aria-labelledby="contact-title"><div class="container contact-grid">
+    <div class="contact-intro"><span class="eyebrow">Contact &amp; opportunities</span><h2 id="contact-title">Let's connect.</h2><p>For research discussions, potential collaborations, or questions about studying with us, please contact the relevant faculty member.</p></div>
+    <div><h3>Visit Hiroshima University</h3><address>Higashi-Hiroshima Campus<br>1-7-1 Kagamiyama<br>Higashi-Hiroshima, Hiroshima<br>739-8521, Japan</address><p class="contact-small" style="margin-top:15px">Prof. Nagahara's office: C716,<br>School of Integrated Arts and Sciences.</p><a href="https://www.hiroshima-u.ac.jp/en/access" style="font-size:.85rem">Campus access information</a></div>
+    <div><h3>Research &amp; study inquiries</h3><p class="contact-small"><strong>Prof. Masaaki Nagahara</strong><a href="mailto:nagam@hiroshima-u.ac.jp">nagam@hiroshima-u.ac.jp</a></p><div class="contact-links"><a href="https://www.hiroshima-u.ac.jp/en/adse/admission">Graduate admissions</a><a href="https://www.hiroshima-u.ac.jp/en/adse/staff/informatics-and-data-science">University research group directory</a><a href="https://www.hiroshima-u.ac.jp/en/adse">Graduate School website</a></div></div>
+  </div></section>
+</main>
+<footer class="footer"><div class="container"><p>© <span id="copyright-year">2026</span> Intelligent Control Systems Lab · Hiroshima University</p><div class="footer-links"><a href="#home">Back to top</a><a href="https://www.hiroshima-u.ac.jp/en">Hiroshima University</a></div></div></footer>
+<script>
+  'use strict';
+  // Navigation and filtering only. All page content is available without JavaScript.
+  const menuButton = document.querySelector('.menu-toggle');
+  const navigation = document.querySelector('#primary-navigation');
+  function closeMenu() { navigation.classList.remove('is-open'); menuButton.setAttribute('aria-expanded', 'false'); }
+  menuButton.addEventListener('click', () => { const opened = navigation.classList.toggle('is-open'); menuButton.setAttribute('aria-expanded', String(opened)); });
+  navigation.addEventListener('click', (event) => { if (event.target.closest('a')) closeMenu(); });
+  document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && navigation.classList.contains('is-open')) { closeMenu(); menuButton.focus(); } });
+  document.addEventListener('click', (event) => { if (!event.target.closest('.site-header')) closeMenu(); });
+  const desktop = window.matchMedia('(min-width:901px)');
+  desktop.addEventListener('change', (event) => { if (event.matches) closeMenu(); });
+
+  const navLinks = [...navigation.querySelectorAll('a')];
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      const visible = entries.filter((entry) => entry.isIntersecting).sort((a,b) => b.intersectionRatio-a.intersectionRatio);
+      if (!visible.length) return;
+      navLinks.forEach((link) => { if (link.getAttribute('href') === '#' + visible[0].target.id) link.setAttribute('aria-current','location'); else link.removeAttribute('aria-current'); });
+    }, {rootMargin:'-100px 0px -45% 0px', threshold:[0,.15,.4]});
+    document.querySelectorAll('main > section[id]').forEach((section) => observer.observe(section));
+  }
+
+  const animationButton = document.querySelector('.animation-toggle');
+  const illustration = document.querySelector('.hero-visual');
+  const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function syncMotion() { animationButton.hidden = motionPreference.matches; }
+  syncMotion(); motionPreference.addEventListener('change', syncMotion);
+  animationButton.addEventListener('click', () => { const paused = illustration.classList.toggle('visual-paused'); animationButton.setAttribute('aria-pressed', String(paused)); animationButton.textContent = paused ? 'Play animation' : 'Pause animation'; });
+
+  const articles = [...document.querySelectorAll('.publication')];
+  const search = document.querySelector('#publication-search');
+  const filters = [...document.querySelectorAll('.filter')];
+  let selectedType = 'all';
+  // Pure helper, shared by the interface and the validation script.
+  function publicationMatches(articleType, text, type, query) { return (type === 'all' || articleType === type) && text.toLocaleLowerCase().includes(query.trim().toLocaleLowerCase()); }
+  function filterPublications() {
+    let total = 0;
+    articles.forEach((article) => { const show = publicationMatches(article.dataset.type, article.innerText, selectedType, search.value); article.hidden = !show; if (show) total++; });
+    document.querySelector('#publication-count').textContent = `${total} selected publication${total === 1 ? '' : 's'}`;
+    document.querySelector('#publication-empty').hidden = total > 0;
+  }
+  filters.forEach((button) => button.addEventListener('click', () => { selectedType = button.dataset.type; filters.forEach((filter) => filter.setAttribute('aria-pressed', String(filter === button))); filterPublications(); }));
+  search.addEventListener('input', filterPublications);
+  document.querySelector('#publication-tools').hidden = false;
+  document.querySelector('#copyright-year').textContent = String(new Date().getFullYear());
+</script>
 </body>
 </html>
