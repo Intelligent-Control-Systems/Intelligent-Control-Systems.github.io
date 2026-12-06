@@ -1,0 +1,36 @@
+[
+  {
+    "_instructions": "Copy this template object, replace the sample text with your own content, and set enabled to true to publish it. This template is hidden by default. Use an empty string for links or images you do not need. Use YYYY-MM-DD for deadline, or null if there is no deadline. The deadline is displayed only; positions do not close automatically. Replace the sample email address before publishing.",
+    "enabled": false,
+    "title": "YOUR POSITION TITLE",
+    "status": "Open",
+    "description": "Describe the research topic, candidate requirements, funding, and application materials here.",
+    "deadline": null,
+    "link": "mailto:your-email@example.com",
+    "linkText": "Contact us to apply"
+  },
+  {
+    "title": "Master's & doctoral study",
+    "status": "By inquiry",
+    "description": "Prospective graduate students interested in control, optimization, and learning can contact the relevant faculty member to discuss research interests and supervision availability.",
+    "deadline": null,
+    "link": "https://www.hiroshima-u.ac.jp/en/adse/admission",
+    "linkText": "Graduate admissions information"
+  },
+  {
+    "title": "Postdoctoral research",
+    "status": "By inquiry",
+    "description": "Please contact Prof. Nagahara to ask whether a suitable postdoctoral opportunity or fellowship collaboration is currently available.",
+    "deadline": null,
+    "link": "mailto:nagam@hiroshima-u.ac.jp?subject=Postdoctoral%20research%20inquiry",
+    "linkText": "Inquire about postdoctoral research"
+  },
+  {
+    "title": "Visiting researchers",
+    "status": "By inquiry",
+    "description": "Researchers interested in a visit or joint research can get in touch to discuss possible topics, timing, and arrangements.",
+    "deadline": null,
+    "link": "mailto:nagam@hiroshima-u.ac.jp?subject=Research%20visit%20inquiry",
+    "linkText": "Discuss a research visit"
+  }
+]

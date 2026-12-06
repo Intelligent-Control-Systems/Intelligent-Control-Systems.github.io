@@ -1,0 +1,64 @@
+[
+  {
+    "_instructions": "Copy this template object, replace the sample text with your own content, and set enabled to true to publish it. This template is hidden by default. Use an empty string for links or images you do not need. Choose sparse, network, or learning for illustration. Keep project photographs in the images folder.",
+    "enabled": false,
+    "title": "YOUR PROJECT TITLE",
+    "kicker": "Research theme · YOUR RESEARCH AREA",
+    "description": "Write a short introduction to your project here.",
+    "image": "images/your-project.jpg",
+    "imageAlt": "Describe what is shown in the project image.",
+    "illustration": "network",
+    "tags": [
+      "Keyword 1",
+      "Keyword 2"
+    ],
+    "overview": "Describe the research question, proposed approach, and expected or achieved results here.",
+    "link": "",
+    "linkText": "Project details"
+  },
+  {
+    "title": "Sparse & optimal control",
+    "kicker": "Research theme · Optimization",
+    "description": "How can control achieve its objective while using fewer actuation and communication resources?",
+    "image": "images/project-sparse-control.jpg",
+    "imageAlt": "Sparse and optimal control project",
+    "illustration": "sparse",
+    "tags": [
+      "Sparse modeling",
+      "Hands-off control"
+    ],
+    "overview": "We explore optimization methods that connect sparse representations with controller design, including maximum hands-off control and convex optimization.",
+    "link": "https://nagahara-masaaki.github.io/spm_en.html",
+    "linkText": "Related book, code & lectures"
+  },
+  {
+    "title": "Distributed coordination",
+    "kicker": "Research theme · Coordination",
+    "description": "How can local interactions support coordinated behavior across a network of dynamical systems?",
+    "image": "images/project-networked-systems.jpg",
+    "imageAlt": "Distributed coordination and networked systems project",
+    "illustration": "network",
+    "tags": [
+      "Multi-agent systems",
+      "Consensus"
+    ],
+    "overview": "Consensus and distributed optimization provide a foundation for understanding how information exchange shapes the behavior of interconnected systems.",
+    "link": "#publications",
+    "linkText": "Explore selected publications"
+  },
+  {
+    "title": "Data-driven control",
+    "kicker": "Research theme · Learning",
+    "description": "How can measured data and system structure work together to inform the design of feedback controllers?",
+    "image": "images/project-data-driven-control.jpg",
+    "imageAlt": "Learning and data-driven control project",
+    "illustration": "learning",
+    "tags": [
+      "System identification",
+      "Learning"
+    ],
+    "overview": "We study data-driven analysis and control, combining information from measurements with mathematical descriptions of dynamical systems.",
+    "link": "https://sites.google.com/view/tiwata",
+    "linkText": "Related research profile"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "_instructions": "Copy this template object, replace the sample text with your own content, and set enabled to true to publish it. This template is hidden by default. Use an empty string for links or images you do not need. Use YYYY, YYYY-MM, or YYYY-MM-DD for date. Items appear in file order; place the newest announcement immediately after this hidden template.",
+    "enabled": false,
+    "date": "2026-12-06",
+    "type": "Publication",
+    "title": "YOUR NEWS TITLE",
+    "description": "Write the news announcement here, including the people, event, or publication involved.",
+    "link": ""
+  },
+  {
+    "date": "2026-04",
+    "type": "Conference paper",
+    "title": "Lyapunov analysis of augmented primal-dual gradient flow",
+    "description": "A paper by Mengmou Li, Lijun Zhu, and Masaaki Nagahara was accepted for IFAC 2026.",
+    "link": "https://arxiv.org/abs/2604.15624"
+  },
+  {
+    "date": "2026-02",
+    "type": "Research support",
+    "title": "JSPS support for early-career research",
+    "description": "Mengmou Li announced the approval of his Grant-in-Aid for Early-Career Scientists application.",
+    "link": "https://mengmouli.github.io/"
+  },
+  {
+    "date": "2025",
+    "type": "Open-access book",
+    "title": "Compressed Sensing Approach to Systems and Control",
+    "description": "Masaaki Nagahara's book is available with accompanying Python code and teaching materials.",
+    "link": "https://nagahara-masaaki.github.io/spm_en.html"
+  }
+]
