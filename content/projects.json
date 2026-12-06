@@ -1,64 +1,252 @@
 [
   {
-    "_instructions": "Copy this template object, replace the sample text with your own content, and set enabled to true to publish it. This template is hidden by default. Use an empty string for links or images you do not need. Choose sparse, network, or learning for illustration. Keep project photographs in the images folder.",
+    "_instructions": "Copy this hidden template object, replace the sample content, and set enabled to true. Set kicker to Active or Past followed by the funding program. Include the funding period, grant number, and faculty role in tags or overview. Use an empty image string to keep the fallback illustration. Choose sparse, network, or learning for illustration. Status labels are maintained manually. Fields beginning with an underscore are editor notes and are not displayed.",
     "enabled": false,
     "title": "YOUR PROJECT TITLE",
-    "kicker": "Research theme · YOUR RESEARCH AREA",
+    "kicker": "Active · FUNDING PROGRAM",
     "description": "Write a short introduction to your project here.",
-    "image": "images/your-project.jpg",
+    "image": "",
     "imageAlt": "Describe what is shown in the project image.",
     "illustration": "network",
     "tags": [
-      "Keyword 1",
-      "Keyword 2"
+      "YYYY–YYYY",
+      "Faculty Name · PI",
+      "GRANT NUMBER"
     ],
-    "overview": "Describe the research question, proposed approach, and expected or achieved results here.",
+    "overview": "Official title: YOUR OFFICIAL PROJECT TITLE. Funding: FUNDING AGENCY AND PROGRAM. Period: START DATE to END DATE. Lab member: FACULTY NAME (PI, Co-PI, or Co-Investigator). Describe the research aims here.",
     "link": "",
     "linkText": "Project details"
   },
   {
-    "title": "Sparse & optimal control",
-    "kicker": "Research theme · Optimization",
-    "description": "How can control achieve its objective while using fewer actuation and communication resources?",
-    "image": "images/project-sparse-control.jpg",
-    "imageAlt": "Sparse and optimal control project",
-    "illustration": "sparse",
-    "tags": [
-      "Sparse modeling",
-      "Hands-off control"
-    ],
-    "overview": "We explore optimization methods that connect sparse representations with controller design, including maximum hands-off control and convex optimization.",
-    "link": "https://nagahara-masaaki.github.io/spm_en.html",
-    "linkText": "Related book, code & lectures"
-  },
-  {
-    "title": "Distributed coordination",
-    "kicker": "Research theme · Coordination",
-    "description": "How can local interactions support coordinated behavior across a network of dynamical systems?",
-    "image": "images/project-networked-systems.jpg",
-    "imageAlt": "Distributed coordination and networked systems project",
+    "enabled": true,
+    "title": "ASPIRE-CPDS: Control with Prediction and Learning",
+    "kicker": "Active · JST ASPIRE",
+    "description": "An international collaboration developing mathematical foundations for cyber-physical dynamical systems through control, prediction, and learning.",
+    "image": "",
+    "imageAlt": "ASPIRE-CPDS: Control with Prediction and Learning",
     "illustration": "network",
     "tags": [
-      "Multi-agent systems",
-      "Consensus"
+      "2024–2030",
+      "Masaaki Nagahara · Co-PI"
     ],
-    "overview": "Consensus and distributed optimization provide a foundation for understanding how information exchange shapes the behavior of interconnected systems.",
-    "link": "#publications",
-    "linkText": "Explore selected publications"
+    "overview": "Official title: Building Mathematical Foundation for Cyber Physical Dynamical Systems: Interdisciplinary Research and Human Resource Development on Control with Prediction and Learning. Funding: Japan Science and Technology Agency (JST), ASPIRE. Period: December 2024 to March 2030. Japan-side PI: Yoshio Ebihara, Kyushu University. Masaaki Nagahara is a Co-PI and leads the Hiroshima University team, whose research includes sparse modeling. The project also supports international researcher exchange and training.",
+    "link": "https://ctrl.ees.kyushu-u.ac.jp/en/project/index.html",
+    "linkText": "Official project information",
+    "_verifiedOn": "2026-12-06",
+    "_sources": [
+      "https://ctrl.ees.kyushu-u.ac.jp/en/project/index.html",
+      "https://ctrl.ees.kyushu-u.ac.jp/en/project/members.html",
+      "https://www.jst.go.jp/aspire/en/program_e/assignment_e/index.html"
+    ]
   },
   {
-    "title": "Data-driven control",
-    "kicker": "Research theme · Learning",
-    "description": "How can measured data and system structure work together to inform the design of feedback controllers?",
-    "image": "images/project-data-driven-control.jpg",
-    "imageAlt": "Learning and data-driven control project",
+    "enabled": true,
+    "title": "Locally Structured Spectral Learning of Dynamical Systems and Symbolic Regression for Governing Equations",
+    "kicker": "Active · JSPS KAKENHI · Scientific Research (A)",
+    "description": "Data-driven identification of governing equations by combining spectral learning, Koopman representations, and locally structured unitary networks.",
+    "image": "",
+    "imageAlt": "Locally Structured Spectral Learning of Dynamical Systems and Symbolic Regression for Governing Equations",
     "illustration": "learning",
     "tags": [
-      "System identification",
-      "Learning"
+      "2026–2030",
+      "26H02490",
+      "Masaaki Nagahara · Co-Investigator"
     ],
-    "overview": "We study data-driven analysis and control, combining information from measurements with mathematical descriptions of dynamical systems.",
-    "link": "https://sites.google.com/view/tiwata",
-    "linkText": "Related research profile"
+    "overview": "Funding: JSPS KAKENHI, Grant-in-Aid for Scientific Research (A), project 26H02490. Period: 1 April 2026 to 31 March 2030. PI: Shogo Muramatsu, Niigata University. Masaaki Nagahara participates as a Co-Investigator. The project connects numerical operator representations with symbolic equations and investigates applications to complex river and ground phenomena.",
+    "link": "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-26H02490/",
+    "linkText": "Official project information",
+    "_verifiedOn": "2026-12-06",
+    "_sources": [
+      "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-26H02490/"
+    ]
+  },
+  {
+    "enabled": true,
+    "title": "Accelerated Optimization under General Constraints",
+    "kicker": "Active · JSPS KAKENHI · Early-Career Scientists",
+    "description": "Theory and convergence analysis for accelerated optimization algorithms subject to general nonlinear constraints.",
+    "image": "",
+    "imageAlt": "Accelerated Optimization under General Constraints",
+    "illustration": "learning",
+    "tags": [
+      "2026–2029",
+      "26K17401",
+      "Mengmou Li · PI"
+    ],
+    "overview": "Official title: Theoretical Development and Convergence Analysis of Accelerated Optimization Algorithms under General Constraints. Funding: JSPS KAKENHI, Grant-in-Aid for Early-Career Scientists, project 26K17401. Period: 1 April 2026 to 31 March 2029. PI: Mengmou Li, Hiroshima University. The project constructs projected algorithms from unconstrained methods while preserving convergence guarantees, considering continuous- and discrete-time formulations and Euclidean and non-Euclidean geometries.",
+    "link": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-26K17401/",
+    "linkText": "Official project information",
+    "_verifiedOn": "2026-12-06",
+    "_sources": [
+      "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-26K17401/"
+    ]
+  },
+  {
+    "enabled": true,
+    "title": "Data-driven Water Level Control of River Networks",
+    "kicker": "Active · JSPS KAKENHI · Challenging Research (Pioneering)",
+    "description": "Modeling river-network water levels through directed graph structures to support integrated prediction and flood control.",
+    "image": "",
+    "imageAlt": "Data-driven Water Level Control of River Networks",
+    "illustration": "network",
+    "tags": [
+      "2024–2027",
+      "24K21314",
+      "Masaaki Nagahara · Co-Investigator"
+    ],
+    "overview": "Official title: Challenges in data-driven integrated water level control of river channel networks: dynamics modeling in directed graph structures. Funding: JSPS KAKENHI, Grant-in-Aid for Challenging Research (Pioneering), project 24K21314. Period: 28 June 2024 to 31 March 2027. PI: Shogo Muramatsu, Niigata University. Masaaki Nagahara participates as a Co-Investigator. Research combines directed graph signal processing, dynamical modeling, and control for river-basin management.",
+    "link": "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24K21314/",
+    "linkText": "Official project information",
+    "_verifiedOn": "2026-12-06",
+    "_sources": [
+      "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24K21314/"
+    ]
+  },
+  {
+    "enabled": true,
+    "title": "Physically Explainable Machine Learning through Optimal Control",
+    "kicker": "Past · JSPS KAKENHI · Scientific Research (B)",
+    "description": "An optimal-control approach to machine learning that explicitly incorporates physical dynamics and constraints.",
+    "image": "",
+    "imageAlt": "Physically Explainable Machine Learning through Optimal Control",
+    "illustration": "learning",
+    "tags": [
+      "2023–2026",
+      "23K26130 / 23H01436",
+      "Masaaki Nagahara · PI"
+    ],
+    "overview": "Official title: Optimal Control Approach for Machine Learning Models with Physical Explainability. Funding: JSPS KAKENHI, Grant-in-Aid for Scientific Research (B). PI: Masaaki Nagahara, Hiroshima University. The award began under project 23H01436 in FY2023 and continued under 23K26130 from 1 April 2024 to 31 March 2026. These identifiers refer to the same project and are listed once. The research formulates physically constrained learning as optimal control and studies applications including mobility data.",
+    "link": "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-23K26130/",
+    "linkText": "Official project information",
+    "_verifiedOn": "2026-12-06",
+    "_sources": [
+      "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-23K26130/"
+    ]
+  },
+  {
+    "enabled": true,
+    "title": "Absolute Stability for Optimization Analysis",
+    "kicker": "Past · JSPS KAKENHI · Research Activity Start-up",
+    "description": "Using multivariable absolute-stability theory to establish rigorous stability and convergence guarantees for optimization algorithms.",
+    "image": "",
+    "imageAlt": "Absolute Stability for Optimization Analysis",
+    "illustration": "learning",
+    "tags": [
+      "2024–2026",
+      "24K23864",
+      "Mengmou Li · PI"
+    ],
+    "overview": "Official title: Reconstruction of Absolute Stability of Multivariable Control Systems for Optimization Analysis. Funding: JSPS KAKENHI, Grant-in-Aid for Research Activity Start-up, project 24K23864. Period: 31 July 2024 to 31 March 2026. PI: Mengmou Li, Hiroshima University. Research uses frequency-domain tools, multipliers, and integral quadratic constraints to analyze multivariable systems and optimization algorithms.",
+    "link": "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24K23864/",
+    "linkText": "Official project information",
+    "_verifiedOn": "2026-12-06",
+    "_sources": [
+      "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24K23864/"
+    ]
+  },
+  {
+    "enabled": true,
+    "title": "Locally Structured Unitary Networks for Dynamic Systems Modeling",
+    "kicker": "Past · JSPS KAKENHI · Scientific Research (A)",
+    "description": "Interpretable data-driven modeling of dynamical systems using structured networks and tangent-space learning.",
+    "image": "",
+    "imageAlt": "Locally Structured Unitary Networks for Dynamic Systems Modeling",
+    "illustration": "learning",
+    "tags": [
+      "2022–2026",
+      "22H00512",
+      "Masaaki Nagahara · Co-Investigator"
+    ],
+    "overview": "Official title: Locally Structured Unitary Networks and Tangent Space Learning for Dynamic Systems Modeling. Funding: JSPS KAKENHI, Grant-in-Aid for Scientific Research (A), project 22H00512. Period: 1 April 2022 to 31 March 2026. PI: Shogo Muramatsu, Niigata University. Masaaki Nagahara participates as a Co-Investigator. The project develops locally structured unitary layers for interpretable modeling and explores applications related to disaster prevention.",
+    "link": "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-22H00512/",
+    "linkText": "Official project information",
+    "_verifiedOn": "2026-12-06",
+    "_sources": [
+      "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-22H00512/"
+    ]
+  },
+  {
+    "enabled": true,
+    "title": "Safe, Privacy-Aware, and Resource-Efficient Control for Cyber-Physical Systems",
+    "kicker": "Past · JSPS KAKENHI · International Research Collaboration",
+    "description": "An international project addressing safety, privacy, and efficient resource use in cyber-physical and networked systems.",
+    "image": "",
+    "imageAlt": "Safe, Privacy-Aware, and Resource-Efficient Control for Cyber-Physical Systems",
+    "illustration": "network",
+    "tags": [
+      "2022–2026",
+      "22KK0155",
+      "Masaaki Nagahara · Co-Investigator"
+    ],
+    "overview": "Official title: Safe, Privacy-Aware, and Resource-Efficient Control Framework for Cyber-Physical Systems. Funding: JSPS KAKENHI, Fund for the Promotion of Joint International Research (Fostering Joint International Research (B)), project 22KK0155. Period: 7 October 2022 to 31 March 2026. PI: Kai Cai, Osaka Metropolitan University. Masaaki Nagahara participates as a Co-Investigator, with work including resource-efficient control. Topics include multi-agent safety, privacy-aware control, and sparse control.",
+    "link": "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-22KK0155/",
+    "linkText": "Official project information",
+    "_verifiedOn": "2026-12-06",
+    "_sources": [
+      "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-22KK0155/"
+    ]
+  },
+  {
+    "enabled": true,
+    "title": "Machine Learning under Differential Equations",
+    "kicker": "Past · JSPS KAKENHI · Scientific Research (B)",
+    "description": "Reformulating learning problems constrained by differential equations using nonsmooth optimal control.",
+    "image": "",
+    "imageAlt": "Machine Learning under Differential Equations",
+    "illustration": "learning",
+    "tags": [
+      "2020–2023",
+      "20H02172",
+      "Masaaki Nagahara · PI"
+    ],
+    "overview": "Official title: Machine Learning under Differential Equations: An Approach by Non-smooth Optimal Control. Funding: JSPS KAKENHI, Grant-in-Aid for Scientific Research (B), project 20H02172. Period: 1 April 2020 to 31 March 2023. PI: Masaaki Nagahara, then at the University of Kitakyushu. The project investigated connections between dynamical-system estimation, constrained regression, and optimal control, including applications to mobility and other physical systems.",
+    "link": "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-20H02172/",
+    "linkText": "Official project information",
+    "_verifiedOn": "2026-12-06",
+    "_sources": [
+      "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-20H02172/"
+    ]
+  },
+  {
+    "enabled": true,
+    "title": "Sparse Modeling of Bird Flight and Applications to Drones",
+    "kicker": "Past · JSPS KAKENHI · Challenging Research (Exploratory)",
+    "description": "Studying intermittent bird flight through sparse optimal control and exploring energy-efficient drone control.",
+    "image": "",
+    "imageAlt": "Sparse Modeling of Bird Flight and Applications to Drones",
+    "illustration": "sparse",
+    "tags": [
+      "2020–2023",
+      "20K21008",
+      "Masaaki Nagahara · PI"
+    ],
+    "overview": "Official title: Analysis of bounding flight in birds by dynamic sparse modeling and its application to drones. Funding: JSPS KAKENHI, Grant-in-Aid for Challenging Research (Exploratory), project 20K21008. Period: 30 July 2020 to 31 March 2023. PI: Masaaki Nagahara, then at the University of Kitakyushu. Research examined nonlinear sparse optimal control and its use in analyzing bounding flight and coordinating multiple drones.",
+    "link": "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-20K21008/",
+    "linkText": "Official project information",
+    "_verifiedOn": "2026-12-06",
+    "_sources": [
+      "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-20K21008/"
+    ]
+  },
+  {
+    "enabled": true,
+    "title": "Sparse Control Theory for Green Technology",
+    "kicker": "Past · JSPS KAKENHI · Scientific Research (B)",
+    "description": "Foundations and algorithms for sparse and maximum hands-off control aimed at reducing actuation and energy use.",
+    "image": "",
+    "imageAlt": "Sparse Control Theory for Green Technology",
+    "illustration": "sparse",
+    "tags": [
+      "2015–2019",
+      "15H02668",
+      "Masaaki Nagahara · PI"
+    ],
+    "overview": "Funding: JSPS KAKENHI, Grant-in-Aid for Scientific Research (B), project 15H02668. Period: 1 April 2015 to 31 March 2019. PI: Masaaki Nagahara, at Kyoto University and subsequently the University of Kitakyushu. Research developed sparse optimal control theory, numerical algorithms, and extensions to model predictive control.",
+    "link": "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-15H02668/",
+    "linkText": "Official project information",
+    "_verifiedOn": "2026-12-06",
+    "_sources": [
+      "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-15H02668/"
+    ]
   }
 ]
