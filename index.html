@@ -91,7 +91,7 @@
        Replace titles, descriptions, tags, and image paths with your specific project information.
        Every photograph is read from images/. Missing files retain the vector illustration. -->
   <section id="projects" class="section" aria-labelledby="projects-title"><div class="container">
-    <div class="section-head"><div><span class="eyebrow">Projects</span><h2 id="projects-title">Research in focus.</h2></div><p>Explore selected themes in control, coordination, and learning. Each brings a systems perspective to a different research question.</p></div>
+    <div class="section-head"><div><span class="eyebrow">Projects</span><h2 id="projects-title">Funded research projects.</h2></div><p>Selected funded projects in control, optimization, and learning. Explore current and past projects, funding periods, and our faculty members' roles.</p></div>
     <div class="projects-grid">
       <article class="project-card">
         <div class="project-media image-slot"><img class="content-photo" src="images/project-sparse-control.jpg" alt="Sparse and optimal control project" decoding="async" hidden><svg class="image-fallback" viewBox="0 0 280 160" aria-hidden="true" fill="none"><path d="M20 128H263M30 128V22" stroke="#b7c4d5"/><path d="M48 128V90M76 128V47M104 128V112M132 128V69M160 128V31M188 128V110M216 128V57M244 128V99" stroke="#c4cedb" stroke-width="9"/><path d="M76 128V47M160 128V31M216 128V57" stroke="#80334f" stroke-width="9"/><path d="M34 51C77 75 94 23 137 38S204 84 253 36" stroke="#172d43" stroke-width="2" stroke-dasharray="4 5"/></svg></div>
@@ -268,5 +268,7 @@
   document.querySelector('#publication-tools').hidden = false;
   document.querySelector('#copyright-year').textContent = String(new Date().getFullYear());
 </script>
+<!-- Load editable project, news, and position entries from content/. -->
+<script src="assets/content.js" defer></script>
 </body>
 </html>
