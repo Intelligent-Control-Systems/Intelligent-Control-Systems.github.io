@@ -44,6 +44,13 @@
     .students-list li{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:5px 15px;padding:15px 0;border-bottom:1px solid var(--line)}
     .student-name{color:var(--ink);font-weight:600}
     .student-program{color:var(--muted);font-size:.85rem}
+    .students-list .member-entry{justify-content:flex-start;align-items:flex-start;flex-wrap:nowrap}
+    .member-details{min-width:0;flex:1;overflow-wrap:anywhere}
+    .member-details .student-program{display:block;margin-top:5px}
+    .member-details p{color:var(--muted);font-size:.85rem;margin-top:5px}
+    .member-details .person-links{margin-top:10px;flex-wrap:wrap}
+    .member-entry .person-top{width:60px;height:60px;flex:0 0 60px;border-radius:50%}
+    .member-entry .initials{width:50px;height:50px;font-size:1rem}
     @media(max-width:640px){.students-list{grid-template-columns:1fr}.students-section{margin-top:30px;padding-top:24px}}
   
     /* Compact citations: title, authors, venue, and one PDF link flow together. */
@@ -147,10 +154,11 @@
     </div>
   </div></section>
 
-  <!-- EDIT: PEOPLE — upload portraits to images/ using the filenames below. -->
+  <!-- EDIT: PEOPLE — edit content/people.json; retain the existing images/ folder. -->
   <section id="people" class="section soft" aria-labelledby="people-title"><div class="container">
     <div class="section-head"><div><span class="eyebrow">People</span><h2 id="people-title">Meet our team.</h2></div><p>Faculty and students working across control theory, optimization, learning, and their applications.</p></div>
     <figure class="lab-photo image-slot" hidden><img src="images/lab.jpg" alt="Members of the Intelligent Control Systems Lab" decoding="async" hidden><figcaption>Intelligent Control Systems Lab · Hiroshima University</figcaption></figure>
+    <div id="people-content">
     <div class="people-grid">
       <article class="person"><div class="person-top image-slot"><span class="initials image-fallback" aria-hidden="true">MN</span><img class="content-photo person-photo" src="images/nagahara.jpg" alt="Masaaki Nagahara" decoding="async" hidden></div><div class="person-content"><h3>Masaaki Nagahara</h3><p class="role">Professor</p><p class="interests">Control theory, machine learning, and sparse modeling.</p><div class="person-links"><a href="https://nagahara-masaaki.github.io/" aria-label="Masaaki Nagahara personal website">Website</a><a href="mailto:nagam@hiroshima-u.ac.jp" aria-label="Email Masaaki Nagahara">Email</a></div></div></article>
       <article class="person"><div class="person-top image-slot"><span class="initials image-fallback" aria-hidden="true">ML</span><img class="content-photo person-photo" src="images/li.jpg" alt="Mengmou Li" decoding="async" hidden></div><div class="person-content"><h3>Mengmou Li</h3><p class="role">Associate Professor</p><p class="interests">Optimization, systems and control, and cyber-physical systems.</p><div class="person-links"><a href="https://mengmouli.github.io/" aria-label="Mengmou Li personal website">Website</a><a href="mailto:mengmou@hiroshima-u.ac.jp" aria-label="Email Mengmou Li">Email</a></div></div></article>
@@ -160,13 +168,9 @@
     <section class="students-section" aria-labelledby="students-title">
       <h3 id="students-title">Students</h3>
       <p class="students-note">Student information will be added soon.</p>
-      <!-- EDIT: Add student entries below, remove the hidden attribute from the list,
-           and remove the placeholder paragraph above once names are available.
-           Copy this entry for each student; program and year are optional:
-           <li><span class="student-name">Full name</span><span class="student-program">Program / year</span></li>
-      -->
       <ul class="students-list" hidden></ul>
     </section>
+    </div>
     <div class="people-foot"><p>Interested in studying or collaborating with us?</p><a href="#open-positions">Explore opportunities</a></div>
   </div></section>
 
@@ -271,7 +275,7 @@
   document.querySelector('#publication-tools').hidden = false;
   document.querySelector('#copyright-year').textContent = String(new Date().getFullYear());
 </script>
-<!-- Load editable project, news, and position entries from content/. -->
+<!-- Load editable project, news, position, and people entries from content/. -->
 <script src="assets/content.js" defer></script>
 </body>
 </html>
