@@ -1,6 +1,6 @@
 [
   {
-    "_instructions": "Copy this hidden template, replace the sample content, and set enabled to true. Describe the research topic, candidate background, application contact, and any funding conditions in description. Use null for deadline if no recruitment deadline has been set. The link may point to application instructions or an official fellowship page. Fellowship calls and PhD recruitment have separate schedules; verify current funding terms before publishing. Fields beginning with an underscore are editor notes and are not displayed.",
+    "_instructions": "Copy this hidden template and set enabled to true after editing. Describe residency eligibility, research topic, admission application dates, entrance examination period, contact, and funding conditions. Use YYYY-MM-DD for the confirmed formal admission deadline; state the exact time and time zone in description. Keep estimated fellowship dates clearly labeled as provisional estimates, separate from confirmed admission dates. Fields beginning with an underscore are editor notes and are not displayed.",
     "enabled": false,
     "title": "YOUR POSITION TITLE",
     "status": "Open",
@@ -12,29 +12,73 @@
   {
     "enabled": true,
     "title": "PhD: Mobile Robot Learning and Human-Robot Interaction",
-    "status": "Open · 1 PhD",
-    "description": "We invite applications for one PhD position on mobile robots interacting safely with people in dynamic environments. The project combines diffusion-based policy learning with sampling-based model predictive control for robot navigation, motion generation, and human-robot interaction. Experiments will use two small wheeled-legged robots. Candidates interested in robotics, control, or machine learning are welcome. To express interest, send a CV and a short statement of research interests to Prof. Masaaki Nagahara (nagam@hiroshima-u.ac.jp). Funding opportunity: Eligible international applicants may seek support through future calls for the Hiroshima University Global Doctoral Fellowship. Published support includes a gross salary of up to JPY 150,000 per month, depending on working hours, plus research funds of up to JPY 400,000 per year, normally for up to three years. A separate fellowship application, supervisor approval, and university selection are required. As of 7 December 2026, no fellowship application call is open; please check the official page for future calls and eligibility. Doctoral admission is a separate process.",
-    "deadline": null,
+    "status": "Open · Japan residents",
+    "description": "This call is restricted to international applicants currently residing in Japan and seeking doctoral admission in April 2027. Applicants must meet the graduate school admission requirements and obtain prospective supervisor approval. We seek one PhD student to study mobile robots interacting safely with people in dynamic environments. The project combines diffusion-based policy learning with sampling-based model predictive control for navigation and human-robot interaction, using two small wheeled-legged robots. Admission application period: 7-11 December 2026; the deadline is 17:00 JST on 11 December 2026. The oral entrance examination will take place on one day between 12 and 29 January 2027, with the exact date specified by the program. Please contact Prof. Masaaki Nagahara (nagam@hiroshima-u.ac.jp) as soon as possible with a CV and a short research statement. Funding: Eligible applicants may compete for the Hiroshima University Global Doctoral Fellowship. Published support includes a gross salary of up to JPY 150,000 per month, depending on working hours, and research funds of up to JPY 400,000 per year, normally for up to three years. For planning only, the next fellowship application window is estimated to be early December 2026 to early January 2027, inferred from the previous cycle. This is a provisional estimate, not an official schedule: as of 7 December 2026, the next call has not been announced. Please check the official page. Fellowship selection and doctoral admission are separate processes.",
+    "deadline": "2026-12-11",
     "link": "https://www.hiroshima-u.ac.jp/en/fellowship/globaldoctoralfellowship",
     "linkText": "Fellowship eligibility and application calls",
     "_fundingCheckedOn": "2026-12-07",
     "_fundingSources": [
       "https://www.hiroshima-u.ac.jp/en/fellowship/globaldoctoralfellowship",
-      "https://www.hiroshima-u.ac.jp/system/files/290027/Hiroshima%20University%20Global%20Doctoral%20Fellowship%20Application%20Guidelines%20%28October%202026%29.pdf"
-    ]
+      "https://www.hiroshima-u.ac.jp/system/files/290027/Hiroshima%20University%20Global%20Doctoral%20Fellowship%20Application%20Guidelines%20%28October%202026%29.pdf",
+      "https://www.hiroshima-u.ac.jp/en/fellowship/news/94454"
+    ],
+    "_admissionCheckedOn": "2026-12-07",
+    "_admissionSource": "https://www.hiroshima-u.ac.jp/adse/admission/d_admission",
+    "_admissionIntake": "2027-04",
+    "_admissionApplicationPeriod": {
+      "start": "2026-12-07",
+      "end": "2026-12-11",
+      "closingTime": "17:00",
+      "timeZone": "Asia/Tokyo"
+    },
+    "_entranceExaminationPeriod": {
+      "start": "2027-01-12",
+      "end": "2027-01-29",
+      "note": "One program-specified date within this period."
+    },
+    "_fellowshipApplicationEstimate": {
+      "start": "early December 2026",
+      "end": "early January 2027",
+      "status": "Provisional estimate only; next call not yet announced as of 2026-12-07.",
+      "basis": "Previous April-entry cycle: 8 December 2025 to 5 January 2026 at 17:00 JST.",
+      "source": "https://www.hiroshima-u.ac.jp/en/fellowship/news/94454"
+    }
   },
   {
     "enabled": true,
     "title": "PhD: Learning for Cable-Driven Household Manipulation",
-    "status": "Open · 1 PhD",
-    "description": "We invite applications for one PhD position on robot learning for a cable-driven manipulator designed for household assistance. Research will focus on grasping, object manipulation, and complex, multi-step tasks in home environments. Topics include learning-based manipulation, perception-action integration, task planning, and feedback control for reliable execution. Candidates interested in robotics, machine learning, or control are welcome. To express interest, send a CV and a short statement of research interests to Prof. Masaaki Nagahara (nagam@hiroshima-u.ac.jp). Funding opportunity: Eligible international applicants may seek support through future calls for the Hiroshima University Global Doctoral Fellowship. Published support includes a gross salary of up to JPY 150,000 per month, depending on working hours, plus research funds of up to JPY 400,000 per year, normally for up to three years. A separate fellowship application, supervisor approval, and university selection are required. As of 7 December 2026, no fellowship application call is open; please check the official page for future calls and eligibility. Doctoral admission is a separate process.",
-    "deadline": null,
+    "status": "Open · Japan residents",
+    "description": "This call is restricted to international applicants currently residing in Japan and seeking doctoral admission in April 2027. Applicants must meet the graduate school admission requirements and obtain prospective supervisor approval. We seek one PhD student to develop learning and control methods for a cable-driven manipulator for household assistance. Research focuses on grasping, object manipulation, and complex, multi-step tasks, including perception-action integration, task planning, and reliable feedback control. Admission application period: 7-11 December 2026; the deadline is 17:00 JST on 11 December 2026. The oral entrance examination will take place on one day between 12 and 29 January 2027, with the exact date specified by the program. Please contact Prof. Masaaki Nagahara (nagam@hiroshima-u.ac.jp) as soon as possible with a CV and a short research statement. Funding: Eligible applicants may compete for the Hiroshima University Global Doctoral Fellowship. Published support includes a gross salary of up to JPY 150,000 per month, depending on working hours, and research funds of up to JPY 400,000 per year, normally for up to three years. For planning only, the next fellowship application window is estimated to be early December 2026 to early January 2027, inferred from the previous cycle. This is a provisional estimate, not an official schedule: as of 7 December 2026, the next call has not been announced. Please check the official page. Fellowship selection and doctoral admission are separate processes.",
+    "deadline": "2026-12-11",
     "link": "https://www.hiroshima-u.ac.jp/en/fellowship/globaldoctoralfellowship",
     "linkText": "Fellowship eligibility and application calls",
     "_fundingCheckedOn": "2026-12-07",
     "_fundingSources": [
       "https://www.hiroshima-u.ac.jp/en/fellowship/globaldoctoralfellowship",
-      "https://www.hiroshima-u.ac.jp/system/files/290027/Hiroshima%20University%20Global%20Doctoral%20Fellowship%20Application%20Guidelines%20%28October%202026%29.pdf"
-    ]
+      "https://www.hiroshima-u.ac.jp/system/files/290027/Hiroshima%20University%20Global%20Doctoral%20Fellowship%20Application%20Guidelines%20%28October%202026%29.pdf",
+      "https://www.hiroshima-u.ac.jp/en/fellowship/news/94454"
+    ],
+    "_admissionCheckedOn": "2026-12-07",
+    "_admissionSource": "https://www.hiroshima-u.ac.jp/adse/admission/d_admission",
+    "_admissionIntake": "2027-04",
+    "_admissionApplicationPeriod": {
+      "start": "2026-12-07",
+      "end": "2026-12-11",
+      "closingTime": "17:00",
+      "timeZone": "Asia/Tokyo"
+    },
+    "_entranceExaminationPeriod": {
+      "start": "2027-01-12",
+      "end": "2027-01-29",
+      "note": "One program-specified date within this period."
+    },
+    "_fellowshipApplicationEstimate": {
+      "start": "early December 2026",
+      "end": "early January 2027",
+      "status": "Provisional estimate only; next call not yet announced as of 2026-12-07.",
+      "basis": "Previous April-entry cycle: 8 December 2025 to 5 January 2026 at 17:00 JST.",
+      "source": "https://www.hiroshima-u.ac.jp/en/fellowship/news/94454"
+    }
   }
 ]
