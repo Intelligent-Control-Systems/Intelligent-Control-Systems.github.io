@@ -35,6 +35,16 @@
     #projects .project-media:not(.has-photo){display:none}
     #projects .project-media .image-fallback{display:none}
     #projects .project-card{display:flex;flex-direction:column}
+  
+    /* Student list: ready for names, with an optional program or year label. */
+    .students-section{margin-top:42px;padding-top:30px;border-top:1px solid var(--line)}
+    .students-section h3{margin-bottom:16px}
+    .students-note{color:var(--muted);font-size:.94rem}
+    .students-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+    .students-list li{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:5px 15px;padding:15px 0;border-bottom:1px solid var(--line)}
+    .student-name{color:var(--ink);font-weight:600}
+    .student-program{color:var(--muted);font-size:.85rem}
+    @media(max-width:640px){.students-list{grid-template-columns:1fr}.students-section{margin-top:30px;padding-top:24px}}
   </style>
 </head>
 <body>
@@ -85,7 +95,7 @@
   <section id="research" class="section soft" aria-labelledby="research-title"><div class="container">
     <div class="section-head"><div><span class="eyebrow">Research</span><h2 id="research-title">From mathematical foundations<br>to intelligent systems.</h2></div><p>We study the interplay between dynamics, computation, and information across four connected research themes.</p></div>
     <div class="research-grid">
-      <article class="research-item"><div class="research-art" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><ellipse cx="40" cy="40" rx="31" ry="23" stroke="#b2bfd0"/><ellipse cx="40" cy="40" rx="21" ry="15" stroke="#8094ac"/><path d="M9 18C66 3 72 66 38 62C12 59 24 23 45 30C61 38 38 52 39 40" stroke="#80334f" stroke-width="2.5"/><circle cx="40" cy="40" r="3" fill="#172d43"/></svg></div><div><h3>Nonlinear &amp; homogeneous control</h3><p>Stability and feedback design for nonlinear systems, with an emphasis on homogeneity, finite-time convergence, and control under quantized information.</p><div class="tags"><span class="tag">Lyapunov methods</span><span class="tag">Finite-time stability</span><span class="tag">Quantization</span></div></div></article>
+      <article class="research-item"><div class="research-art" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><ellipse cx="40" cy="40" rx="31" ry="23" stroke="#b2bfd0"/><ellipse cx="40" cy="40" rx="21" ry="15" stroke="#8094ac"/><path d="M9 18C66 3 72 66 38 62C12 59 24 23 45 30C61 38 38 52 39 40" stroke="#80334f" stroke-width="2.5"/><circle cx="40" cy="40" r="3" fill="#172d43"/></svg></div><div><h3>Robotic learning and control</h3><p>Learning and feedback control for robotic systems. We study motion planning, reinforcement learning, and safe interaction with dynamic environments.</p><div class="tags"><span class="tag">Reinforcement learning</span><span class="tag">Motion planning</span><span class="tag">Safe control</span></div></div></article>
       <article class="research-item"><div class="research-art" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><path d="M10 66H71M14 66V12" stroke="#b2bfd0"/><path d="M20 66V45M29 66V25M38 66V53M47 66V18M56 66V45M65 66V33" stroke="#c9d1dd" stroke-width="5"/><path d="M29 66V25M47 66V18M65 66V33" stroke="#80334f" stroke-width="5"/><path d="M20 15H37" stroke="#172d43" stroke-width="2"/></svg></div><div><h3>Sparse &amp; optimal control</h3><p>Optimization-based methods for control and estimation. We explore sparsity, maximum hands-off control, and algorithms that use actuation and communication efficiently.</p><div class="tags"><span class="tag">Sparse modeling</span><span class="tag">Convex optimization</span><span class="tag">Optimal control</span></div></div></article>
       <article class="research-item"><div class="research-art" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><path d="M17 22L49 13L67 42L49 66L16 57L17 22L42 40L49 13M16 57L42 40L67 42M42 40L49 66" stroke="#9cacc1" stroke-width="1.7"/><g fill="white" stroke="#172d43" stroke-width="2"><circle cx="17" cy="22" r="5"/><circle cx="49" cy="13" r="5"/><circle cx="67" cy="42" r="5"/><circle cx="49" cy="66" r="5"/><circle cx="16" cy="57" r="5"/></g><circle cx="42" cy="40" r="7" fill="#80334f"/></svg></div><div><h3>Multi-agent &amp; networked systems</h3><p>Coordination and optimization through local interactions. Topics include consensus, distributed algorithms, and the role of communication in collective behavior.</p><div class="tags"><span class="tag">Consensus</span><span class="tag">Distributed optimization</span><span class="tag">Network systems</span></div></div></article>
       <article class="research-item"><div class="research-art" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><rect x="9" y="26" width="24" height="24" rx="3" stroke="#172d43" stroke-width="2"/><rect x="47" y="26" width="24" height="24" rx="3" stroke="#80334f" stroke-width="2"/><path d="M33 38H47M59 50V64H21V50M21 26V14H59V26" stroke="#9cacc1" stroke-width="1.7"/><path d="M16 42L20 34L25 42L29 33M52 41L57 34L63 39L67 33" stroke="#80334f" stroke-width="1.7"/></svg></div><div><h3>Learning &amp; data-driven control</h3><p>Combining system structure with measured data to analyze dynamics and design controllers. We study data-driven methods for reliable decision-making in dynamical systems.</p><div class="tags"><span class="tag">Machine learning</span><span class="tag">System identification</span><span class="tag">Cyber-physical systems</span></div></div></article>
@@ -125,7 +135,7 @@
 
   <!-- EDIT: PEOPLE — upload portraits to images/ using the filenames below. -->
   <section id="people" class="section soft" aria-labelledby="people-title"><div class="container">
-    <div class="section-head"><div><span class="eyebrow">People</span><h2 id="people-title">Meet our faculty.</h2></div><p>Researchers working across control theory, optimization, learning, and their applications.</p></div>
+    <div class="section-head"><div><span class="eyebrow">People</span><h2 id="people-title">Meet our team.</h2></div><p>Faculty and students working across control theory, optimization, learning, and their applications.</p></div>
     <figure class="lab-photo image-slot" hidden><img src="images/lab.jpg" alt="Members of the Intelligent Control Systems Lab" decoding="async" hidden><figcaption>Intelligent Control Systems Lab · Hiroshima University</figcaption></figure>
     <div class="people-grid">
       <article class="person"><div class="person-top image-slot"><span class="initials image-fallback" aria-hidden="true">MN</span><img class="content-photo person-photo" src="images/nagahara.jpg" alt="Masaaki Nagahara" decoding="async" hidden></div><div class="person-content"><h3>Masaaki Nagahara</h3><p class="role">Professor</p><p class="interests">Control theory, machine learning, and sparse modeling.</p><div class="person-links"><a href="https://nagahara-masaaki.github.io/" aria-label="Masaaki Nagahara personal website">Website</a><a href="mailto:nagam@hiroshima-u.ac.jp" aria-label="Email Masaaki Nagahara">Email</a></div></div></article>
@@ -133,7 +143,16 @@
       <article class="person"><div class="person-top image-slot"><span class="initials image-fallback" aria-hidden="true">TI</span><img class="content-photo person-photo" src="images/iwata.jpg" alt="Takumi Iwata" decoding="async" hidden></div><div class="person-content"><h3>Takumi Iwata</h3><p class="role">Assistant Professor<br>(Special Appointment)</p><p class="interests">Data-driven control, network systems, and sparse control.</p><div class="person-links"><a href="https://sites.google.com/view/tiwata" aria-label="Takumi Iwata personal website">Website</a><a href="mailto:tiwata@hiroshima-u.ac.jp" aria-label="Email Takumi Iwata">Email</a></div></div></article>
       <article class="person"><div class="person-top image-slot"><span class="initials image-fallback" aria-hidden="true">YZ</span><img class="content-photo person-photo" src="images/zhou.jpg" alt="Yu Zhou" decoding="async" hidden></div><div class="person-content"><h3>Yu Zhou</h3><p class="role">Assistant Professor<br>(Special Appointment)</p><p class="interests">Nonlinear and homogeneous control, quantization, and robotics.</p><div class="person-links"><a href="https://seeds.office.hiroshima-u.ac.jp/profile/en.50976087085bb11e520e17560c007669.html" aria-label="Yu Zhou university profile">Profile</a><a href="mailto:yuzhou@hiroshima-u.ac.jp" aria-label="Email Yu Zhou">Email</a></div></div></article>
     </div>
-    <!-- Add student and alumni lists here when the names and permissions are confirmed. -->
+    <section class="students-section" aria-labelledby="students-title">
+      <h3 id="students-title">Students</h3>
+      <p class="students-note">Student information will be added soon.</p>
+      <!-- EDIT: Add student entries below, remove the hidden attribute from the list,
+           and remove the placeholder paragraph above once names are available.
+           Copy this entry for each student; program and year are optional:
+           <li><span class="student-name">Full name</span><span class="student-program">Program / year</span></li>
+      -->
+      <ul class="students-list" hidden></ul>
+    </section>
     <div class="people-foot"><p>Interested in studying or collaborating with us?</p><a href="#open-positions">Explore opportunities</a></div>
   </div></section>
 
