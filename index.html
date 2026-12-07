@@ -45,6 +45,20 @@
     .student-name{color:var(--ink);font-weight:600}
     .student-program{color:var(--muted);font-size:.85rem}
     @media(max-width:640px){.students-list{grid-template-columns:1fr}.students-section{margin-top:30px;padding-top:24px}}
+  
+    /* Compact citations: title, authors, venue, and one PDF link flow together. */
+    #publications .publication{grid-template-columns:48px minmax(0,1fr);gap:18px;padding:14px 0}
+    #publications .pub-year{font-family:Arial,"Helvetica Neue",sans-serif;font-size:.9rem;line-height:1.7;font-weight:600;padding-top:0}
+    #publications .pub-citation{font-size:.94rem;line-height:1.65;margin:0;min-width:0}
+    #publications .pub-title{font-weight:600;color:var(--ink)}
+    #publications .pub-title a{color:inherit;text-decoration:none}
+    #publications .pub-title a:hover{color:var(--accent);text-decoration:underline}
+    #publications .pub-authors,#publications .pub-venue{display:inline;font-size:inherit;line-height:inherit;margin:0}
+    #publications .pub-authors{color:var(--muted)}
+    #publications .pub-venue{color:var(--text)}
+    #publications .pub-pdf{font-size:.85rem;font-weight:600;white-space:nowrap;margin-left:5px;text-decoration:none}
+    #publications .pub-pdf:hover{text-decoration:underline}
+    @media(max-width:640px){#publications .publication{grid-template-columns:40px minmax(0,1fr);gap:10px;padding:12px 0}#publications .pub-citation{font-size:.9rem}#publications .pub-year{font-size:.85rem}}
   </style>
 </head>
 <body>
@@ -162,46 +176,11 @@
     <div class="publication-tools" hidden id="publication-tools"><div class="filters" role="group" aria-label="Filter publications by type"><button class="filter" type="button" data-type="all" aria-pressed="true">All work</button><button class="filter" type="button" data-type="journal" aria-pressed="false">Journal articles</button><button class="filter" type="button" data-type="conference" aria-pressed="false">Conference papers</button><button class="filter" type="button" data-type="book" aria-pressed="false">Books</button></div><div class="search-wrap"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="M12 12L17 17" stroke="currentColor" stroke-width="1.5"/></svg><label for="publication-search" class="sr-only">Search selected publications</label><input id="publication-search" type="search" placeholder="Search publications" autocomplete="off"></div></div>
     <p class="pub-count" id="publication-count" role="status" aria-live="polite">5 selected publications</p>
     <div class="publications-list">
-      <article class="publication" data-type="conference"><div class="pub-year">2026</div><div><h3><a href="https://arxiv.org/abs/2604.15624">A Common Lyapunov Matrix Approach to the Exponential Stability of Augmented Primal-Dual Gradient Flow as LPV Systems</a></h3><p class="pub-authors">Mengmou Li, Lijun Zhu, and Masaaki Nagahara</p><p class="pub-venue"><span class="pub-type">Conference</span>IFAC 2026 · accepted; preprint available</p><div class="pub-links"><a href="https://arxiv.org/abs/2604.15624">Preprint</a><a href="https://arxiv.org/pdf/2604.15624">PDF</a><details class="bibtex"><summary>BibTeX</summary><pre>@misc{li2026common,
-  title={A Common Lyapunov Matrix Approach to the Exponential Stability of Augmented Primal-Dual Gradient Flow as LPV Systems},
-  author={Li, Mengmou and Zhu, Lijun and Nagahara, Masaaki},
-  year={2026},
-  eprint={2604.15624},
-  archivePrefix={arXiv},
-  primaryClass={eess.SY},
-  note={Accepted for IFAC 2026}
-}</pre></details></div></div></article>
-      <article class="publication" data-type="journal"><div class="pub-year">2025</div><div><h3><a href="https://www.sciencedirect.com/science/article/pii/S0005109824004679">Convergence Rate Bounds for the Mirror Descent Method: IQCs, Popov Criterion and Bregman Divergence</a></h3><p class="pub-authors">Mengmou Li, Khaled Laib, Takeshi Hatanaka, and Ioannis Lestas</p><p class="pub-venue"><span class="pub-type">Journal</span>Automatica, vol. 171, article 111973</p><div class="pub-links"><a href="https://www.sciencedirect.com/science/article/pii/S0005109824004679">Publisher</a><details class="bibtex"><summary>BibTeX</summary><pre>@article{li2025mirror,
-  title={Convergence Rate Bounds for the Mirror Descent Method: IQCs, Popov Criterion and Bregman Divergence},
-  author={Li, Mengmou and Laib, Khaled and Hatanaka, Takeshi and Lestas, Ioannis},
-  journal={Automatica},
-  volume={171},
-  pages={111973},
-  year={2025}
-}</pre></details></div></div></article>
-      <article class="publication" data-type="book"><div class="pub-year">2025</div><div><h3><a href="https://nagahara-masaaki.github.io/spm_en.html">Compressed Sensing Approach to Systems and Control</a></h3><p class="pub-authors">Masaaki Nagahara</p><p class="pub-venue"><span class="pub-type">Book</span>Now Publishers · open access</p><div class="pub-links"><a href="https://nagahara-masaaki.github.io/CS_now_book.pdf">PDF</a><a href="https://nagahara-masaaki.github.io/spm_en.html">Code &amp; lectures</a><details class="bibtex"><summary>BibTeX</summary><pre>@book{nagahara2025compressed,
-  title={Compressed Sensing Approach to Systems and Control},
-  author={Nagahara, Masaaki},
-  publisher={Now Publishers},
-  address={Boston--Delft},
-  year={2025},
-  doi={10.1561/9781638285052}
-}</pre></details></div></div></article>
-      <article class="publication" data-type="conference"><div class="pub-year">2025</div><div><h3><a href="https://ieeexplore.ieee.org/abstract/document/11108090">Exponential Convergence of Augmented Primal-dual Gradient Algorithms for Partially Strongly Convex Functions</a></h3><p class="pub-authors">Mengmou Li and Masaaki Nagahara</p><p class="pub-venue"><span class="pub-type">Conference</span>American Control Conference (ACC), pp. 2280–2285</p><div class="pub-links"><a href="https://ieeexplore.ieee.org/abstract/document/11108090">Publisher</a><details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{li2025augmented,
-  title={Exponential Convergence of Augmented Primal-dual Gradient Algorithms for Partially Strongly Convex Functions},
-  author={Li, Mengmou and Nagahara, Masaaki},
-  booktitle={2025 American Control Conference (ACC)},
-  pages={2280--2285},
-  year={2025}
-}</pre></details></div></div></article>
-      <article class="publication" data-type="journal"><div class="pub-year">2024</div><div><h3><a href="https://www.sciencedirect.com/science/article/pii/S0005109824000402">Generalized homogeneous rigid-body attitude control</a></h3><p class="pub-authors">Yu Zhou, Andrey Polyakov, and Gang Zheng</p><p class="pub-venue"><span class="pub-type">Journal</span>Automatica, vol. 163, article 111548</p><div class="pub-links"><a href="https://www.sciencedirect.com/science/article/pii/S0005109824000402">Publisher</a><details class="bibtex"><summary>BibTeX</summary><pre>@article{zhou2024homogeneous,
-  title={Generalized homogeneous rigid-body attitude control},
-  author={Zhou, Yu and Polyakov, Andrey and Zheng, Gang},
-  journal={Automatica},
-  volume={163},
-  pages={111548},
-  year={2024}
-}</pre></details></div></div></article>
+      <article class="publication" data-type="conference"><div class="pub-year">2026</div><p class="pub-citation"><span class="pub-title"><a href="https://arxiv.org/abs/2604.15624">A Common Lyapunov Matrix Approach to the Exponential Stability of Augmented Primal-Dual Gradient Flow as LPV Systems</a></span>. <span class="pub-authors">Mengmou Li, Lijun Zhu, and Masaaki Nagahara</span>. <span class="pub-venue">IFAC 2026</span>. <a class="pub-pdf" href="https://arxiv.org/pdf/2604.15624" title="Author manuscript / preprint PDF" aria-label="PDF: A Common Lyapunov Matrix Approach to the Exponential Stability of Augmented Primal-Dual Gradient Flow as LPV Systems">[PDF]</a></p></article>
+      <article class="publication" data-type="journal"><div class="pub-year">2025</div><p class="pub-citation"><span class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0005109824004679">Convergence Rate Bounds for the Mirror Descent Method: IQCs, Popov Criterion and Bregman Divergence</a></span>. <span class="pub-authors">Mengmou Li, Khaled Laib, Takeshi Hatanaka, and Ioannis Lestas</span>. <span class="pub-venue">Automatica, vol. 171, article 111973</span>. <a class="pub-pdf" href="https://arxiv.org/pdf/2304.03886" title="Author manuscript / preprint PDF" aria-label="PDF: Convergence Rate Bounds for the Mirror Descent Method: IQCs, Popov Criterion and Bregman Divergence">[PDF]</a></p></article>
+      <article class="publication" data-type="book"><div class="pub-year">2025</div><p class="pub-citation"><span class="pub-title"><a href="https://nagahara-masaaki.github.io/spm_en.html">Compressed Sensing Approach to Systems and Control</a></span>. <span class="pub-authors">Masaaki Nagahara</span>. <span class="pub-venue">Now Publishers</span>. <a class="pub-pdf" href="https://nagahara-masaaki.github.io/CS_now_book.pdf" title="Open-access book PDF" aria-label="PDF: Compressed Sensing Approach to Systems and Control">[PDF]</a></p></article>
+      <article class="publication" data-type="conference"><div class="pub-year">2025</div><p class="pub-citation"><span class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/11108090">Exponential Convergence of Augmented Primal-dual Gradient Algorithms for Partially Strongly Convex Functions</a></span>. <span class="pub-authors">Mengmou Li and Masaaki Nagahara</span>. <span class="pub-venue">American Control Conference (ACC), pp. 2280–2285</span>. <a class="pub-pdf" href="https://arxiv.org/pdf/2410.02192" title="Author manuscript / preprint PDF" aria-label="PDF: Exponential Convergence of Augmented Primal-dual Gradient Algorithms for Partially Strongly Convex Functions">[PDF]</a></p></article>
+      <article class="publication" data-type="journal"><div class="pub-year">2024</div><p class="pub-citation"><span class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0005109824000402">Generalized homogeneous rigid-body attitude control</a></span>. <span class="pub-authors">Yu Zhou, Andrey Polyakov, and Gang Zheng</span>. <span class="pub-venue">Automatica, vol. 163, article 111548</span>. <a class="pub-pdf" href="https://arxiv.org/pdf/2210.01530" title="Author manuscript / preprint PDF" aria-label="PDF: Generalized homogeneous rigid-body attitude control">[PDF]</a></p></article>
     </div>
     <p class="pub-empty" id="publication-empty" hidden>No publications match your search. Try another title, author, or year.</p>
     <div class="pub-footer"><a href="https://nagahara-masaaki.github.io/jst2_e.html">Masaaki Nagahara · complete publication list</a><a href="https://mengmouli.github.io/Publications.html">Mengmou Li · complete publication list</a></div>
