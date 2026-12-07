@@ -4,21 +4,21 @@
   "interval_ms": 6000,
   "slides": [
     {
-      "image": "images/campus-1.jpg",
+      "image": "images/campus1.jpg",
       "alt": "Aerial view of Hiroshima University Higashi-Hiroshima Campus",
       "caption": "Hiroshima University · Higashi-Hiroshima Campus",
       "source": "https://www.hiroshima-u.ac.jp/about/onlinecampustour",
       "credit": "Photo: Hiroshima University"
     },
     {
-      "image": "images/campus-2.jpg",
-      "alt": "Cherry blossoms on Hiroshima University campus",
+      "image": "images/campus2.jpg",
+      "alt": "Workshop",
       "caption": "Spring on campus · Hiroshima University",
       "source": "https://www.hiroshima-u.ac.jp/en/explore_hu/photo/ss",
       "credit": "Photo: Hiroshima University"
     },
     {
-      "image": "images/campus-3.png",
+      "image": "images/activity1.png",
       "alt": "Golden ginkgo leaves on Hiroshima University campus",
       "caption": "Autumn on campus · Hiroshima University",
       "source": "https://www.hiroshima-u.ac.jp/en/explore_hu/photo/aw",
