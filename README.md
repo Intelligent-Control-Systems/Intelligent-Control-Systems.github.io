@@ -1,17 +1,22 @@
 # ICS Lab: Content Editing Guide
 
-This update package moves Projects, News, and Open Positions into separate JSON files. It works with the single-page HTML supplied in the conversation and retains its layout, styles, illustrations, and interactions. Existing entries are copied from that HTML; their factual details have not been independently verified.
+This package includes the complete `index.html`, the content loader, and editable JSON files. The main file preserves the supplied webpage and already connects `assets/content.js`.
 
 ## One-time installation
 
-1. Extract the package. Place the `content` and `assets` folders in the website root, alongside your existing `index.html`. Keep the existing `images` folder.
-2. Add the following line immediately before `</body>` in `index.html`, after the existing inline script:
+1. Place `index.html`, `content/`, and `assets/` in your website root. Keep your existing `images/` folder.
+2. Commit the files to your GitHub Pages repository and wait for deployment.
+3. The loader is already included in this main file. Do not add another copy of its script tag.
 
-```html
-<script src="assets/content.js" defer></script>
-```
+## Update only the projects
 
-3. Commit the updated `index.html` and both folders to your GitHub Pages repository. Wait for deployment, then open the website.
+If you already use the main file with `assets/content.js` connected, replace only `content/projects.json` and commit the change. Keep the filename exactly `projects.json` and keep it inside `content/`. Wait for deployment, then refresh the webpage.
+
+The projects file contains 11 verified funded projects: 4 active and 7 past projects as of 6 December 2026, plus one hidden copy-and-edit template. Existing generic research-theme cards are replaced by these funded-project entries. All instructions and descriptions are in English. Status labels and funding periods are displayed in the existing card layout; no new loader is required. Public source links, faculty roles, and original project titles are included. Short card titles are editorial summaries; official titles are given in the expanded overview where shortened. Past projects from earlier institutions identify those institutions.
+
+Funding and role details were checked against the linked KAKEN records, JST ASPIRE listing, and ASPIRE-CPDS project and members pages. `_sources` and `_verifiedOn` record verification details for editors and are not displayed. News and position entries are retained from the previously supplied content files.
+
+Active/Past labels are maintained manually and are not automatically updated when a funding period ends. Use `"enabled": false` to hide an individual record if needed. The 23H01436/23K26130 record is listed once because the numbers refer to phases of the same award.
 
 After installation, edit these files to update the corresponding entries:
 
@@ -51,6 +56,24 @@ For example, a completed news entry could look like this:
 
 This example is not automatically added to the website. Keep the hidden template first and place your latest announcement immediately after it.
 
+## Project diagrams and faculty order
+
+The main page hides decorative project diagrams and collapses their empty media areas. Project cards remain full width within their grid columns at tablet sizes. Real project photographs can still appear when provided and successfully loaded. Faculty cards are ordered as Masaaki Nagahara, Mengmou Li, Takumi Iwata, and Yu Zhou. To apply these presentation changes to an existing site, replace the root `index.html`; no content JSON changes are needed.
+
+## Student list
+
+The People section includes a Students subsection below the faculty cards. Until names are supplied, it displays "Student information will be added soon." The HTML contains a commented example entry with a name and optional program or year. When adding names, populate `ul.students-list`, remove its `hidden` attribute, and remove the placeholder paragraph. No student names or program details have been invented.
+
+## Compact publications
+
+Each publication is displayed as one flowing citation: linked title, authors, venue, then a single PDF link. Entries wrap naturally on narrow screens. Per-entry category badges, separate link rows, and BibTeX panels have been removed; type filtering and text search remain available. PDF links for papers may point to author manuscripts or preprints rather than publisher-formatted versions, as identified by the link tooltip.
+
+Additional author-hosted PDF sources checked for this update:
+
+- Mirror descent paper: https://arxiv.org/abs/2304.03886
+- Augmented primal-dual paper: https://arxiv.org/abs/2410.02192
+- Homogeneous attitude control paper: https://arxiv.org/abs/2210.01530
+
 ## Projects fields
 
 | Field | How to fill it in |
@@ -81,6 +104,26 @@ Keep photographs in the `images` folder. The selected illustration is shown if a
 | `enabled` | Set to `true` to display the entry or `false` to hide it. |
 
 News is not automatically sorted. Place the newest visible entry first in the array, after the hidden template if you keep it.
+
+## Current PhD recruitment
+
+The positions file now contains two visible opportunities, each for one PhD student: mobile robot learning and human-robot interaction, and learning for cable-driven household manipulation. Replace only `content/positions.json` on an existing site with the content loader already connected. No main HTML or JavaScript changes are required for these entries.
+
+Both entries include funding information and link to Hiroshima University's official Global Doctoral Fellowship page. Interested candidates are directed to the existing faculty contact and can email the application materials specified in the descriptions. The current call is limited to international applicants residing in Japan for April 2027 entry. Formal admission applications run from 7 to 11 December 2026, closing at 17:00 JST on 11 December. The oral examination is on one program-specified date between 12 and 29 January 2027.
+
+Funding information was checked on 7 December 2026. The fellowship began in FY2026. Current support documentation provides salary up to approximately JPY 150,000 per month, depending on working hours and before deductions, and research funding up to JPY 400,000 per year, normally for up to three years. Fellowship selection and doctoral admission are separate. The official page lists no open fellowship application call as of the verification date. Check future calls and applicable eligibility conditions before applying; recruitment for the lab topics can still be open independently.
+
+The fellowship application window is explicitly labeled as a provisional planning estimate: early December 2026 to early January 2027, inferred from the previous April-entry round (8 December 2025 to 5 January 2026). It is not an announced schedule. The actual forthcoming call determines its dates, eligibility, and conditions. The JSON deadline field refers only to the confirmed doctoral admission deadline, not the estimated fellowship deadline.
+
+Official sources:
+
+- Doctoral admission schedule: https://www.hiroshima-u.ac.jp/adse/admission/d_admission
+- Previous April-entry fellowship call: https://www.hiroshima-u.ac.jp/en/fellowship/news/94454
+- Program and call status: https://www.hiroshima-u.ac.jp/en/fellowship/globaldoctoralfellowship
+- October 2026 application guidelines and support attachment: https://www.hiroshima-u.ac.jp/system/files/290027/Hiroshima%20University%20Global%20Doctoral%20Fellowship%20Application%20Guidelines%20%28October%202026%29.pdf
+- FY2026 establishment announcement: https://www.hiroshima-u.ac.jp/en/news/94246
+
+The original establishment announcement quoted a lower salary figure; the entries use the later support documentation. Employment payments vary with working status and deductions. No fellowship award, tuition waiver, or funding for either lab position is guaranteed by the advertisement.
 
 ## Open Positions fields
 
