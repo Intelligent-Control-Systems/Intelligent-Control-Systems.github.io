@@ -44,14 +44,14 @@
     .students-list li{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:5px 15px;padding:15px 0;border-bottom:1px solid var(--line)}
     .student-name{color:var(--ink);font-weight:600}
     .student-program{color:var(--muted);font-size:.85rem}
-    .students-list .member-entry{justify-content:flex-start;align-items:flex-start;flex-wrap:nowrap}
+    .students-list .member-entry{display:grid;grid-template-columns:140px minmax(0,1fr);align-items:stretch;gap:18px}
     .member-details{min-width:0;flex:1;overflow-wrap:anywhere}
     .member-details .student-program{display:block;margin-top:5px}
     .member-details p{color:var(--muted);font-size:.85rem;margin-top:5px}
     .member-details .person-links{margin-top:10px;flex-wrap:wrap}
-    .member-entry .person-top{width:90px;height:90px;flex:0 0 90px;border-radius:50%}
-    .member-entry .initials{width:76px;height:76px;font-size:1.35rem}
-    @media(max-width:640px){.students-list{grid-template-columns:1fr}.students-section{margin-top:30px;padding-top:24px}.member-entry .person-top{width:80px;height:80px;flex-basis:80px}.member-entry .initials{width:66px;height:66px;font-size:1.2rem}}
+    .member-entry .person-top{width:100%;height:auto;min-height:180px;border-radius:8px}.member-entry .person-photo{object-fit:cover;object-position:center top}
+    .member-entry .initials{width:90px;height:90px;font-size:1.6rem}
+    @media(max-width:640px){.students-list{grid-template-columns:1fr}.students-section{margin-top:30px;padding-top:24px}.students-list .member-entry{grid-template-columns:110px minmax(0,1fr);gap:14px}.member-entry .person-top{min-height:150px}.member-entry .initials{width:76px;height:76px;font-size:1.35rem}}
   
     /* Compact citations: title, authors, venue, and one PDF link flow together. */
     #publications .publication{grid-template-columns:48px minmax(0,1fr);gap:18px;padding:14px 0}
