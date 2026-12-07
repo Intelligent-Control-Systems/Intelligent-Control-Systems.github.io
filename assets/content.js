@@ -159,8 +159,115 @@
     }
   }
 
+  function validatePeople(data) {
+    if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('People must be grouped');
+    const groups = {};
+    ['faculty', 'students', 'visitors', 'alumni'].forEach((key) => {
+      if (!Array.isArray(data[key])) throw new Error(`Missing people group: ${key}`);
+      groups[key] = data[key].filter((row) => {
+        if (!row || typeof row !== 'object' || Array.isArray(row)) throw new Error('Invalid member');
+        if (row.enabled != null && typeof row.enabled !== 'boolean') throw new Error('Invalid enabled value');
+        if (typeof row.name !== 'string' || !row.name.trim()) throw new Error('Missing member name');
+        ['role', 'interests', 'photo', 'website', 'websiteLabel', 'email', 'program', 'supervisor', 'affiliation', 'period', 'graduationYear', 'destination'].forEach((field) => {
+          if (row[field] != null && typeof row[field] !== 'string') throw new Error(`Invalid member ${field}`);
+        });
+        if (row.photo) safeURL(row.photo, true);
+        if (row.website) safeURL(row.website);
+        return row.enabled !== false;
+      });
+    });
+    return groups;
+  }
+
+  function memberLinks(row) {
+    const links = element('div', 'person-links');
+    if (row.website) links.append(link(row.website, row.websiteLabel || 'Website'));
+    if (row.email) links.append(link(`mailto:${row.email}`, 'Email'));
+    return links;
+  }
+
+  function memberPortrait(row) {
+    const slot = element('div', 'person-top image-slot');
+    const initials = row.name.trim().split(/\s+/u).map((word) => Array.from(word)[0]).slice(0, 2).join('');
+    const fallback = element('span', 'initials image-fallback', initials);
+    fallback.setAttribute('aria-hidden', 'true');
+    slot.append(fallback);
+    if (row.photo) {
+      const image = element('img', 'content-photo person-photo');
+      image.hidden = true;
+      image.alt = row.name;
+      image.decoding = 'async';
+      photo(image, slot, fallback);
+      image.src = safeURL(row.photo, true);
+      slot.append(image);
+    }
+    return slot;
+  }
+
+  function facultyMember(row) {
+    const article = element('article', 'person');
+    const body = element('div', 'person-content');
+    body.append(element('h3', '', row.name));
+    if (row.role) body.append(element('p', 'role', row.role));
+    if (row.interests) body.append(element('p', 'interests', row.interests));
+    const links = memberLinks(row);
+    if (links.childElementCount) body.append(links);
+    article.append(memberPortrait(row), body);
+    return article;
+  }
+
+  function listMember(row, group) {
+    const item = element('li', 'member-entry');
+    if (row.photo) item.append(memberPortrait(row));
+    const body = element('div', 'member-details');
+    body.append(element('span', 'student-name', row.name));
+    const fields = group === 'students' ? ['role', 'program'] : group === 'visitors' ? ['role', 'affiliation', 'period'] : ['role', 'graduationYear', 'destination'];
+    const details = fields.map((field) => row[field]).filter(Boolean);
+    if (details.length) body.append(element('span', 'student-program', details.join(' · ')));
+    if (row.supervisor) body.append(element('p', '', `Supervisor: ${row.supervisor}`));
+    if (row.interests) body.append(element('p', '', row.interests));
+    const links = memberLinks(row);
+    if (links.childElementCount) body.append(links);
+    item.append(body);
+    return item;
+  }
+
+  async function loadPeople() {
+    const container = document.querySelector('#people-content');
+    if (!container) return;
+    try {
+      const response = await fetch(new URL('people.json', contentRoot), {cache: 'no-cache'});
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const groups = validatePeople(await response.json());
+      const fragment = document.createDocumentFragment();
+      if (groups.faculty.length) {
+        const grid = element('div', 'people-grid');
+        groups.faculty.forEach((row) => grid.append(facultyMember(row)));
+        fragment.append(grid);
+      }
+      ['students', 'visitors', 'alumni'].forEach((key) => {
+        if (key !== 'students' && !groups[key].length) return;
+        const section = element('section', 'students-section');
+        section.setAttribute('aria-labelledby', `${key}-title`);
+        const title = element('h3', '', key[0].toUpperCase() + key.slice(1));
+        title.id = `${key}-title`;
+        section.append(title);
+        if (groups[key].length) {
+          const list = element('ul', 'students-list');
+          groups[key].forEach((row) => list.append(listMember(row, key)));
+          section.append(list);
+        } else section.append(element('p', 'students-note', 'Student information will be added soon.'));
+        fragment.append(section);
+      });
+      container.replaceChildren(fragment);
+    } catch (error) {
+      console.warn('Could not load people.json; retaining existing content.', error);
+    }
+  }
+
   // Each section loads independently; one malformed file does not block the others.
   void Promise.allSettled([
+    loadPeople(),
     load('projects.json', '#projects .projects-grid', project, 'projects', 'Project updates will be posted here.'),
     load('news.json', '#news .news-list', news, 'news', 'News updates will be posted here.'),
     load('positions.json', '#open-positions .opportunities-list', position, 'positions', 'There are no advertised positions at present. Please contact us to discuss future opportunities.')
