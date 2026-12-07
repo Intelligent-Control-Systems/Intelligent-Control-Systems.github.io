@@ -85,6 +85,7 @@
       image.loading = i ? 'lazy' : 'eager';
       image.draggable = false;
       if (i === 0) image.fetchPriority = 'high';
+      image.style.objectFit = slide.fit === 'cover' ? 'cover' : 'contain';
       if (slide.position) image.style.objectPosition = slide.position;
       item.append(image);
       track.append(item);
