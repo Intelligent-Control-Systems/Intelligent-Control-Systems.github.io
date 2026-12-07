@@ -44,6 +44,18 @@
   ],
   "students": [
     {
+      "enabled": true,
+      "name": "Zihe Yu (余子河)",
+      "role": "Master’s Student",
+      "interests": "Embodied AI, Multi-Agent Systems, UAV Control. Research topic: Compressed State Exchange for Bandwidth-Efficient UAV Formation Control.",
+      "photo": "images/ZiheYu.jpg",
+      "website": "https://github.com/weiastraia",
+      "websiteLabel": "GitHub",
+      "email": "m265916@hiroshima-u.ac.jp",
+      "program": "M1",
+      "supervisor": ""
+    },
+    {
       "_instructions": "Copy this entry, replace the sample values, and set enabled to true. Empty optional fields are omitted from the page. Photos and links are optional.",
       "enabled": false,
       "name": "Full Name",
