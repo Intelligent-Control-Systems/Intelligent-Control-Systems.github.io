@@ -66,6 +66,26 @@
     #publications .pub-pdf{font-size:.85rem;font-weight:600;white-space:nowrap;margin-left:5px;text-decoration:none}
     #publications .pub-pdf:hover{text-decoration:underline}
     @media(max-width:640px){#publications .publication{grid-template-columns:40px minmax(0,1fr);gap:10px;padding:12px 0}#publications .pub-citation{font-size:.9rem}#publications .pub-year{font-size:.85rem}}
+  
+    /* Campus carousel: photos are configured in content/hero.json. */
+    .hero-visual.campus-carousel{margin:0;max-width:none;width:100%;outline-offset:6px}
+    .campus-viewport{position:relative;overflow:hidden;border-radius:12px;background:#e8edf1;aspect-ratio:4/3;touch-action:pan-y;box-shadow:0 14px 40px #172d4312}
+    .campus-track{display:flex;width:100%;height:100%;transition:transform .65s cubic-bezier(.22,.61,.36,1);will-change:transform}
+    .campus-slide{flex:0 0 100%;width:100%;height:100%;min-width:0}
+    .campus-slide img{display:block;width:100%;height:100%;object-fit:cover;user-select:none}
+    .campus-arrow{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:44px;display:grid;place-items:center;border:1px solid #ffffff80;border-radius:6px;background:#ffffffd9;color:var(--ink);font:32px/1 Georgia,serif;cursor:pointer;box-shadow:0 2px 10px #172d4312}
+    .campus-arrow:hover{background:#fff}.campus-prev{left:14px}.campus-next{right:14px}
+    .campus-footer{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:17px}
+    .campus-meta{min-width:0}.campus-caption{font-size:.79rem;line-height:1.55;color:var(--muted)}
+    .campus-credit{display:inline-block;font-size:.69rem;color:var(--muted);text-decoration:none;margin-top:3px}.campus-credit:hover{text-decoration:underline}
+    .campus-controls,.campus-dots{display:flex;align-items:center;gap:7px;flex-shrink:0}
+    .campus-dot{display:grid;place-items:center;width:24px;height:28px;border:0;padding:0;background:none;cursor:pointer}
+    .campus-dot::before{content:"";width:6px;height:6px;border-radius:50%;background:#b7c3d0;transition:background .2s}
+    .campus-dot[aria-pressed="true"]::before{background:var(--accent)}
+    .campus-play{width:28px;height:28px;background:none;border:0;color:var(--muted);font-size:.7rem;cursor:pointer}
+    .campus-carousel button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+    @media(max-width:640px){.campus-footer{gap:8px;margin-top:13px}.campus-caption{font-size:.73rem}.campus-credit{font-size:.65rem}.campus-controls,.campus-dots{gap:2px}.campus-arrow{width:34px;height:40px}.campus-prev{left:10px}.campus-next{right:10px}}
+    @media(prefers-reduced-motion:reduce){.campus-track{transition:none}}
   </style>
 </head>
 <body>
@@ -90,23 +110,17 @@
         <div class="hero-actions"><a class="button" href="#research">Explore our research</a><a class="button secondary" href="#people">Meet the team</a></div>
         <p class="hero-affiliation">Graduate School of Advanced Science and Engineering<br>Hiroshima University · Higashi-Hiroshima, Japan</p>
       </div>
-      <figure class="hero-visual" style="margin:0" aria-labelledby="network-caption">
-        <svg viewBox="0 0 530 445" role="img" aria-labelledby="network-title network-description">
-          <title id="network-title">Connected systems and collective behavior</title>
-          <desc id="network-description">An illustrative network of interacting agents. Connecting lines represent communication between systems. This is a conceptual illustration, not experimental data.</desc>
-          <defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#cbd5e2"/></pattern><radialGradient id="network-glow"><stop stop-color="#e1e8f5" stop-opacity=".7"/><stop offset="1" stop-color="#f5f7fb" stop-opacity="0"/></radialGradient></defs>
-          <rect x="20" y="20" width="490" height="390" fill="url(#grid)" opacity=".6"/>
-          <circle cx="265" cy="220" r="205" fill="url(#network-glow)"/>
-          <g fill="none" stroke="#d9dfea" stroke-width="1"><ellipse cx="265" cy="223" rx="199" ry="133" transform="rotate(-28 265 223)"/><ellipse cx="265" cy="223" rx="196" ry="139" transform="rotate(33 265 223)"/><circle cx="265" cy="223" r="163" stroke-dasharray="3 7"/><path d="M45 353H488M83 50V390"/></g>
-          <g class="orbital-ring" fill="none" stroke="#b8c5d9" opacity=".7"><ellipse cx="265" cy="235" rx="204" ry="63" transform="rotate(-46 265 235)"/></g>
-          <g stroke="#9faec5" stroke-width="1.5" fill="none"><path d="M130 161L244 102L385 151L417 285L294 342L155 306L130 161L272 226L385 151M244 102L272 226L294 342M155 306L272 226L417 285M130 161L385 151M244 102L155 306"/></g>
-          <g stroke="#80334f" stroke-width="2" fill="none" class="flow-edge"><path d="M130 161L272 226L385 151M244 102L272 226L294 342M155 306L272 226L417 285"/></g>
-          <g fill="#fff" stroke="#172d43" stroke-width="2"><circle cx="130" cy="161" r="18"/><circle cx="244" cy="102" r="18"/><circle cx="385" cy="151" r="18"/><circle cx="417" cy="285" r="18"/><circle cx="294" cy="342" r="18"/><circle cx="155" cy="306" r="18"/></g>
-          <g fill="#172d43"><circle cx="130" cy="161" r="5"/><circle cx="244" cy="102" r="5"/><circle cx="385" cy="151" r="5"/><circle cx="417" cy="285" r="5"/><circle cx="294" cy="342" r="5"/><circle cx="155" cy="306" r="5"/></g>
-          <circle cx="272" cy="226" r="34" fill="#80334f" opacity=".08"/><circle cx="272" cy="226" r="23" fill="#80334f"/><circle cx="272" cy="226" r="7" fill="white"/>
-          <g font-family="Arial,sans-serif" font-size="12" fill="#596a7b"><text x="96" y="125">AGENT</text><text x="357" y="115">SYSTEM</text><text x="364" y="335">INTERACTION</text><text x="102" y="387" font-size="11" letter-spacing="2">LOCAL RULES. COLLECTIVE BEHAVIOR.</text></g>
-        </svg>
-        <figcaption class="visual-caption" id="network-caption"><span>Networked intelligence · conceptual illustration</span><button type="button" class="animation-toggle" aria-pressed="false">Pause animation</button></figcaption>
+      <figure class="hero-visual campus-carousel" aria-label="Hiroshima University campus photos" aria-roledescription="carousel" tabindex="0">
+        <div class="campus-viewport">
+          <div class="campus-track"><div class="campus-slide"><img src="images/campus-1.jpg" width="500" height="375" alt="Aerial view of Hiroshima University Higashi-Hiroshima Campus" fetchpriority="high" decoding="async"></div></div>
+          <button type="button" class="campus-arrow campus-prev" aria-label="Previous photo" hidden>‹</button>
+          <button type="button" class="campus-arrow campus-next" aria-label="Next photo" hidden>›</button>
+        </div>
+        <figcaption class="campus-footer">
+          <div class="campus-meta"><p class="campus-caption">Hiroshima University · Higashi-Hiroshima Campus</p><a class="campus-credit" href="https://www.hiroshima-u.ac.jp/about/onlinecampustour">Photo: Hiroshima University</a></div>
+          <div class="campus-controls" hidden><div class="campus-dots" role="group" aria-label="Choose campus photo"></div><button type="button" class="campus-play" aria-label="Pause slideshow">❚❚</button></div>
+        </figcaption>
+        <span class="campus-status sr-only" role="status" aria-live="polite"></span>
       </figure>
     </div>
   </section>
@@ -251,12 +265,7 @@
     document.querySelectorAll('main > section[id]').forEach((section) => observer.observe(section));
   }
 
-  const animationButton = document.querySelector('.animation-toggle');
-  const illustration = document.querySelector('.hero-visual');
-  const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
-  function syncMotion() { animationButton.hidden = motionPreference.matches; }
-  syncMotion(); motionPreference.addEventListener('change', syncMotion);
-  animationButton.addEventListener('click', () => { const paused = illustration.classList.toggle('visual-paused'); animationButton.setAttribute('aria-pressed', String(paused)); animationButton.textContent = paused ? 'Play animation' : 'Pause animation'; });
+
 
   const articles = [...document.querySelectorAll('.publication')];
   const search = document.querySelector('#publication-search');
@@ -277,5 +286,6 @@
 </script>
 <!-- Load editable project, news, position, and people entries from content/. -->
 <script src="assets/content.js" defer></script>
+<script src="assets/carousel.js" defer></script>
 </body>
 </html>
