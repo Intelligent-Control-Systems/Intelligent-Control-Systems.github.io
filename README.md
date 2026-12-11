@@ -107,13 +107,29 @@ News is not automatically sorted. Place the newest visible entry first in the ar
 
 ## Current PhD recruitment
 
-The positions file now contains two visible opportunities, each for one PhD student: mobile robot learning and human-robot interaction, and learning for cable-driven household manipulation. Replace only `content/positions.json` on an existing site with the content loader already connected. No main HTML or JavaScript changes are required for these entries.
+The positions file contains two opportunities, each for one PhD student: mobile robot learning and human-robot interaction, and learning for cable-driven household manipulation. Each card links to the shared application form in `index.html`. The application deadline and the admission application-window text have been removed; both `deadline` values are `null`. The existing residency eligibility, April 2027 intake, and examination information are retained. This form is an initial lab inquiry and does not replace formal admission or fellowship applications.
 
-Both entries include funding information and link to Hiroshima University's official Global Doctoral Fellowship page. Interested candidates are directed to the existing faculty contact and can email the application materials specified in the descriptions. The current call is limited to international applicants residing in Japan for April 2027 entry. Formal admission applications run from 7 to 11 December 2026, closing at 17:00 JST on 11 December. The oral examination is on one program-specified date between 12 and 29 January 2027.
+Funding information was checked on 7 December 2026. No fellowship award, tuition waiver, or funding is guaranteed by the advertisement. Applicants should check official calls for current conditions.
 
-Funding information was checked on 7 December 2026. The fellowship began in FY2026. Current support documentation provides salary up to approximately JPY 150,000 per month, depending on working hours and before deductions, and research funding up to JPY 400,000 per year, normally for up to three years. Fellowship selection and doctoral admission are separate. The official page lists no open fellowship application call as of the verification date. Check future calls and applicable eligibility conditions before applying; recruitment for the lab topics can still be open independently.
+### CV upload and faculty email notifications
 
-The fellowship application window is explicitly labeled as a provisional planning estimate: early December 2026 to early January 2027, inferred from the previous April-entry round (8 December 2025 to 5 January 2026). It is not an announced schedule. The actual forthcoming call determines its dates, eligibility, and conditions. The JSON deadline field refers only to the confirmed doctoral admission deadline, not the estimated fellowship deadline.
+Deploy `index.html`, `assets/application.js`, and `content/positions.json` together. The form uses native HTTPS multipart submission to [FormSubmit](https://formsubmit.co/documentation). It asks for name, email, affiliation, opportunity, a short introduction, and one PDF CV (up to 10 MB). Default reCAPTCHA and a honeypot are enabled. The provider processes uploaded materials; the applicant must agree before submission. Do not put applications or CVs in this public repository.
+
+| Delivery | Recipient |
+| --- | --- |
+| To | Yu Zhou — yuzhou@hiroshima-u.ac.jp |
+| CC | Masaaki Nagahara — nagam@hiroshima-u.ac.jp |
+| CC | Mengmou Li — mengmou@hiroshima-u.ac.jp |
+| CC | Takumi Iwata — tiwata@hiroshima-u.ac.jp |
+
+**Required activation before accepting real applications:**
+
+1. Open the deployed site through HTTPS, fill the form with clearly labeled test data and a non-sensitive sample PDF, and complete FormSubmit's verification.
+2. Open the activation email sent to `yuzhou@hiroshima-u.ac.jp` and confirm the form. Check spam if necessary. This is required once for this form; changing its primary recipient requires activation again.
+3. Submit a second test with a sample PDF after activation. Verify all four recipients receive the message and attachment, and that Reply goes to the applicant. Do not use a real CV for the first test: FormSubmit does not retain uploaded files while waiting for activation.
+4. Announce the form only after this delivery check passes. Frontend tests alone cannot confirm email delivery. If the provider cannot deliver, the page also offers an email application link addressed to all four faculty members.
+
+No email password or API key belongs in the repository. To update recipients, edit the form `action`, `_cc`, privacy/recipient text, and fallback email link in `index.html` together. When editing position titles, update the opportunity options in the form to match. Native browser submission opens FormSubmit for its verification and result; the website does not display a fabricated success message.
 
 Official sources:
 

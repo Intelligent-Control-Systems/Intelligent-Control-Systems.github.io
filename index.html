@@ -86,6 +86,21 @@
     .campus-carousel button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
     @media(max-width:640px){.campus-footer{gap:8px;margin-top:13px}.campus-caption{font-size:.73rem}.campus-credit{font-size:.65rem}.campus-controls,.campus-dots{gap:2px}.campus-arrow{width:34px;height:40px}.campus-prev{left:10px}.campus-next{right:10px}}
     @media(prefers-reduced-motion:reduce){.campus-track{transition:none}}
+    /* Application form uses native validation and multipart file submission. */
+    .opportunities-layout>*,.application-form{min-width:0}
+    .application-form{display:grid;gap:8px;margin-top:24px;scroll-margin-top:130px}
+    .application-form>label{font-size:.85rem;font-weight:600;color:var(--ink);margin-top:9px}
+    .application-form input:not([type="checkbox"]),.application-form select,.application-form textarea{width:100%;min-width:0;max-width:100%;border:1px solid #bfcbd6;border-radius:4px;background:#fff;color:var(--ink);padding:10px 11px;font:inherit;font-size:.9rem}
+    .application-form select{white-space:normal}
+    .application-form textarea{resize:vertical}
+    .application-form input[type="file"]{font-size:.8rem;padding:9px}
+    .application-form small{font-size:.76rem;line-height:1.55;color:var(--muted);overflow-wrap:anywhere}
+    .application-form .application-honeypot{display:none}
+    .application-form .application-consent{display:flex;align-items:flex-start;gap:10px;font-weight:400;font-size:.78rem;line-height:1.6}
+    .application-consent input{flex:none;margin:5px 0 0;width:16px;height:16px;accent-color:var(--accent)}
+    .opportunities-aside .application-form .button{margin-top:14px;width:100%}
+    .opportunities-aside .application-error{font-size:.8rem;margin-top:0;color:#a32230}
+    @media(max-width:1100px) and (min-width:901px){.opportunities-layout{grid-template-columns:1.2fr 1fr}}
   </style>
 </head>
 <body>
@@ -204,17 +219,59 @@
     <div class="pub-footer"><a href="https://nagahara-masaaki.github.io/jst2_e.html">Masaaki Nagahara · complete publication list</a><a href="https://mengmouli.github.io/Publications.html">Mengmou Li · complete publication list</a></div>
   </div></section>
 
-  <!-- EDIT: OPEN POSITIONS — current entries are inquiry routes, not confirmed vacancies.
-       Add specific positions, funding, eligibility, deadlines, and application links only when confirmed. -->
+  <!-- EDIT: OPEN POSITIONS — entries are loaded from content/positions.json.
+       The application form sends materials through FormSubmit after email activation. -->
   <section id="open-positions" class="section soft" aria-labelledby="positions-title"><div class="container">
-    <div class="section-head"><div><span class="eyebrow">Open Positions</span><h2 id="positions-title">Explore opportunities<br>with our team.</h2></div><p>Interested in our research? Contact us to discuss current supervision, research positions, or possible visits.</p></div>
+    <div class="section-head"><div><span class="eyebrow">Open Positions</span><h2 id="positions-title">Explore opportunities<br>with our team.</h2></div><p>Interested in joining us? Explore our research opportunities and submit your CV for review by our faculty.</p></div>
     <div class="opportunities-layout">
       <div class="opportunities-list">
         <article class="opportunity"><div class="opportunity-head"><h3>Master's &amp; doctoral study</h3><span class="inquiry-label">By inquiry</span></div><p>Prospective graduate students interested in control, optimization, and learning can contact the relevant faculty member to discuss research interests and supervision availability.</p><a href="https://www.hiroshima-u.ac.jp/en/adse/admission">Graduate admissions information</a></article>
         <article class="opportunity"><div class="opportunity-head"><h3>Postdoctoral research</h3><span class="inquiry-label">By inquiry</span></div><p>Please contact Prof. Nagahara to ask whether a suitable postdoctoral opportunity or fellowship collaboration is currently available.</p><a href="mailto:nagam@hiroshima-u.ac.jp?subject=Postdoctoral%20research%20inquiry">Inquire about postdoctoral research</a></article>
         <article class="opportunity"><div class="opportunity-head"><h3>Visiting researchers</h3><span class="inquiry-label">By inquiry</span></div><p>Researchers interested in a visit or joint research can get in touch to discuss possible topics, timing, and arrangements.</p><a href="mailto:nagam@hiroshima-u.ac.jp?subject=Research%20visit%20inquiry">Discuss a research visit</a></article>
       </div>
-      <aside class="opportunities-aside" aria-labelledby="inquiry-title"><span class="eyebrow">Get in touch</span><h3 id="inquiry-title">Start a conversation.</h3><p>A brief introduction, your research interests, and your preferred timing are useful starting points. You may also share your CV or personal website.</p><p>Availability and funding depend on the specific opportunity. Graduate applicants should consult the University's admissions information for the formal application process.</p><a class="button" href="mailto:nagam@hiroshima-u.ac.jp?subject=Research%20opportunity%20inquiry">Contact Prof. Nagahara</a><a class="admissions-link" href="#people">Find a faculty contact</a></aside>
+      <aside class="opportunities-aside" aria-labelledby="application-title">
+        <span class="eyebrow">Apply to join us</span>
+        <h3 id="application-title">Send your application.</h3>
+        <p>Introduce yourself and upload your CV. Your materials will be shared with Masaaki Nagahara, Mengmou Li, Takumi Iwata, and Yu Zhou.</p>
+        <!-- Before announcing this form, submit a non-sensitive test from the live site,
+             activate it via yuzhou@hiroshima-u.ac.jp, then test all four inboxes. -->
+        <form id="application-form" class="application-form" action="https://formsubmit.co/yuzhou@hiroshima-u.ac.jp" method="POST" enctype="multipart/form-data">
+          <input type="hidden" name="_cc" value="nagam@hiroshima-u.ac.jp,mengmou@hiroshima-u.ac.jp,tiwata@hiroshima-u.ac.jp">
+          <input type="hidden" name="_subject" value="[ICS Lab] New research application">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_url" value="https://intelligent-control-systems.github.io/#open-positions">
+          <input type="text" name="_honey" class="application-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label for="app-name">Full name</label>
+          <input id="app-name" name="name" autocomplete="name" maxlength="150" required>
+          <label for="app-email">Email address</label>
+          <input id="app-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+          <label for="app-affiliation">Current university or affiliation</label>
+          <input id="app-affiliation" name="affiliation" autocomplete="organization" maxlength="200" required>
+          <label for="app-position">Research opportunity</label>
+          <select id="app-position" name="position" required>
+            <option value="" disabled selected>Select an opportunity</option>
+            <option value="PhD: Mobile Robot Learning and Human-Robot Interaction">Mobile robots &amp; HRI (PhD)</option>
+            <option value="PhD: Learning for Cable-Driven Household Manipulation">Cable-driven robotics (PhD)</option>
+            <option>Other research or study inquiry</option>
+          </select>
+          <label for="app-message">Brief introduction and research interests</label>
+          <textarea id="app-message" name="message" rows="4" maxlength="2000" required></textarea>
+          <label for="app-cv">CV / resume (PDF)</label>
+          <input id="app-cv" name="attachment" type="file" accept=".pdf,application/pdf" aria-describedby="app-cv-hint app-file-error" required>
+          <small id="app-cv-hint">One PDF, up to 10 MB. Please omit sensitive identity documents.</small>
+          <p id="app-file-error" class="application-error" role="alert" hidden></p>
+          <label class="application-consent" for="app-consent">
+            <input id="app-consent" type="checkbox" name="consent" value="I agree to processing by FormSubmit and review by the four ICS Lab faculty members." required>
+            <span>I agree to have my application processed by <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer">FormSubmit</a> and shared with the four faculty members for application review.</span>
+          </label>
+          <button class="button" type="submit">Submit application</button>
+          <small>You will continue to FormSubmit to complete verification and submission.</small>
+        </form>
+        <p>This is an initial inquiry to the lab. Formal university admission and fellowship applications are separate processes.</p>
+        <a class="admissions-link" href="https://www.hiroshima-u.ac.jp/en/adse/admission">Graduate admissions information</a>
+        <a class="admissions-link" href="https://www.hiroshima-u.ac.jp/en/fellowship/globaldoctoralfellowship">Global Doctoral Fellowship information</a>
+        <a class="admissions-link" href="mailto:yuzhou@hiroshima-u.ac.jp?cc=nagam%40hiroshima-u.ac.jp%2Cmengmou%40hiroshima-u.ac.jp%2Ctiwata%40hiroshima-u.ac.jp&amp;subject=ICS%20Lab%20application">Having trouble? Email your application</a>
+      </aside>
     </div>
   </div></section>
 
@@ -287,5 +344,6 @@
 <!-- Load editable project, news, position, and people entries from content/. -->
 <script src="assets/content.js" defer></script>
 <script src="assets/carousel.js" defer></script>
+<script src="assets/application.js" defer></script>
 </body>
 </html>
